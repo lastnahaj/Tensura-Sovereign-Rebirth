@@ -1,5 +1,7 @@
 # Quests & Shop
 
+Open the **FTB Quests** book if your confirmed profile shows it. Use the visible chapter, task and reward text as your guide. [The roadmap](roadmap.md) records an eight-quest first-steps chapter on a separate playable test profile. It does not establish the quest counts or rewards on the live realm.
+
 ## Campaign target
 
 TSR's planned handcrafted campaign targets:
@@ -39,7 +41,7 @@ The opening chapter gives players a concise rundown of:
 
 ## Shop
 
-**Quest Shop** is the progression-gated economy layer.
+**Quest Shop** is the planned progression-gated economy layer. This page does not verify a live shop location, server command, currency, or prices. Check the current realm instructions or ask staff before trading.
 
 Planned categories include:
 - Starting supplies
@@ -53,4 +55,4 @@ Planned categories include:
 
 The Shop does **not** sell completed awakenings, Ultimate Skills, top-tier finished gear, Soul Grade, or other progression-ending rewards.
 
-Normal mob coin drops are disabled or kept near-zero; currency primarily comes from quests, bosses, and repeatable systems.
+The design aims to favor quest, boss, and repeatable rewards over routine mob drops. Live earn rates, drop amounts, and rewards need separate verification.

@@ -18,7 +18,8 @@ The project combines character evolution, skills, Great Sage, Gear Evolution, su
 ## Documentation
 
 - **Documentation site:** https://tsr.infinitegamingservers.com/
-- [Getting Started](docs/getting-started.md)
+- [Install & Join](docs/join.md)
+- [First Hour](docs/getting-started.md)
 - [Progression Overview](docs/progression-overview.md)
 - [Mod Manifest](docs/mod-manifest.md)
 - [Compatibility Matrix](docs/compatibility-matrix.md)

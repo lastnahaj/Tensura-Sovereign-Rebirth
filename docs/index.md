@@ -15,7 +15,8 @@ hide:
     <p class="home-hero-tagline">A new life. A world of possibilities.</p>
     <p class="home-hero-description">Find your race. Master your skills. Turn your first steps into a story worth telling.</p>
     <div class="home-hero-actions">
-      <a class="home-button home-button--primary" href="getting-started/">Get started <span aria-hidden="true">↗</span></a>
+      <a class="home-button home-button--primary" href="join/">Install &amp; Join <span aria-hidden="true">→</span></a>
+      <a class="home-button home-button--secondary" href="getting-started/">First Hour <span aria-hidden="true">→</span></a>
       <a class="home-button home-button--secondary" href="#explore">Explore the wiki <span aria-hidden="true">↓</span></a>
     </div>
     <p class="home-hero-mantra">Reincarnate <i>·</i> Evolve <i>·</i> Build <i>·</i> Awaken <i>·</i> Rule</p>
@@ -26,7 +27,7 @@ hide:
 </section>
 
 <div class="home-edition-bar">
-  <p><span class="home-live-dot" aria-hidden="true"></span><strong>Version 1 Beta</strong><span>NeoForge · Minecraft 1.21.1</span></p>
+  <p><strong>Pack documentation</strong><span>Minecraft Java 1.21.1 · NeoForge</span></p>
   <a href="roadmap/">See what’s being built <span aria-hidden="true">→</span></a>
 </div>
 

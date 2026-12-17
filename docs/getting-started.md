@@ -1,6 +1,6 @@
 ---
-title: Getting Started
-description: A visual first-hour guide to joining TSR, surviving reincarnation, and choosing a progression path.
+title: First Hour
+description: A player guide to creating your first character, equipping a skill, and claiming your first chunk in TSR.
 ---
 
 <div class="onboarding-hero">
@@ -9,22 +9,22 @@ description: A visual first-hour guide to joining TSR, surviving reincarnation, 
 <div class="onboarding-hero-copy">
 <p class="reference-eyebrow">New player field guide</p>
 <h1>Enter the realm</h1>
-<p>Understand your reincarnation, secure a home, and choose a first pursuit. This field guide turns the opening hour into a route you can actually follow.</p>
+<p>Create your character, equip a skill, and protect a place to build. Use this route once you are in the world.</p>
 <div class="onboarding-hero-actions">
 <a class="md-button md-button--primary" href="./#your-first-hour">Start the first-hour route</a>
-<a class="md-button" href="../current-modlist/">Browse the current modlist</a>
+<a class="md-button" href="../join/">Install &amp; Join</a>
 </div>
 </div>
 </div>
 
 ## Your first hour
 
-<div class="first-hour-route" id="your-first-hour">
+<div class="first-hour-route">
   <article data-step="1">
     <span>00–10</span>
-    <h3>Read your reincarnation</h3>
-    <p>Finish character creation, then inspect your race and starting abilities before committing to fights. A starting form is the beginning of a route—not your permanent ceiling.</p>
-    <a href="../tensura-reference/core-mechanics/reincarnation/">Reincarnation guide →</a>
+    <h3>Create your character</h3>
+    <p>Read the races offered by the opening menu. Pick a starting race, then inspect its abilities before committing to fights.</p>
+    <a href="../tensura-reference/core-mechanics/getting-started/">Base Tensura starting race menu →</a>
   </article>
   <article data-step="2">
     <span>10–25</span>
@@ -35,16 +35,22 @@ description: A visual first-hour guide to joining TSR, surviving reincarnation, 
   <article data-step="3">
     <span>25–45</span>
     <h3>Learn your power loop</h3>
-    <p>EP tracks broad character power; Magicules, Aura, mastery, and skills have distinct jobs. Check the controls menu for your active bindings instead of assuming a default key.</p>
+    <p>Find the character menu action in Controls. Inspect your skills and equip one in an available slot. Read its resource costs before using it.</p>
     <a href="../skills-ep-and-magicules/">Understand resources →</a>
   </article>
   <article data-step="4">
     <span>45–60</span>
     <h3>Claim and choose</h3>
-    <p>Create or join an FTB team, protect your first home, then choose a progression route. You can change direction later—TSR is designed around parallel tracks.</p>
+    <p>Agree who will own a shared base, then confirm your first claim in the FTB Chunks map. Pick a progression route after your base is protected.</p>
     <a href="../teams-and-claims/">Protect your home →</a>
   </article>
 </div>
+
+### Opening race choice and your first skill
+
+- **Use the opening race menu.** The [Race & Evolution guide](race-and-evolution.md) explains TSR's starting restrictions. The choices you see depend on the profile. The [Reincarnation spell](tensura-reference/core-mechanics/reincarnation.md) is a later reset mechanic with costs. Do not use it to try a starting race.
+- **Start with one skill.** Find the character menu action in **Options → Controls**, open it, and inspect the skills your character actually has. Select a usable skill and assign it to an empty slot if the menu offers one. Check the controls and costs on that profile before trying it in a safe area, away from other players and builds.
+- **Use the quest book as your checklist.** If your profile exposes FTB Quests, open the quest book and read the tasks already visible to you. The [campaign design](campaign.md) does not promise the same chapter or rewards on every profile.
 
 !!! tip "Three habits that prevent most early frustration"
     Read tooltips before spending rare resources, verify keybinds in the current Controls screen, and treat quest or guide status labels literally. Installed content may still be undergoing balance or integration validation.

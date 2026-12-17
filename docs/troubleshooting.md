@@ -13,11 +13,19 @@ Always report:
 
 ## Player problems
 
-### Wrong Java or loader
-Confirm Java 21, Minecraft 1.21.1, and NeoForge 21.1.248 before changing mods or deleting configuration.
+### My client cannot join
+
+Confirm your installed pack file and access with staff. Compare the launcher profile and loader with the [Install & Join guide](join.md). The wiki's development target is Minecraft Java 1.21.1, NeoForge 21.1.248, and Java 21. The target does not confirm that a particular public file matches the live realm.
+
+- If you see a mod or registry mismatch, keep your current install intact, record the error, and ask for the exact client profile. Do not add or remove individual mods to make the message disappear.
+- If you see an access error, ask staff about current admission. A public download does not grant server access.
+- If you hit a timeout or cannot reach the address, report your error and the time it happened through the support route in the [official IGS Discord](https://discord.gg/cYDhqDN82E).
+
+Include the profile or file label, what you did, and the relevant error. Leave out session identifiers and credentials. Keep a copy of saves before reinstalling.
 
 ### Quest or menu presentation
-The handcrafted campaign and FancyMenu/Drippy presentation are not complete in the current tracked beta. Missing planned presentation is not equivalent to a runtime corruption.
+
+The [roadmap](roadmap.md) records an eight-quest first-steps chapter and a FancyMenu/Drippy smoke test on a playable test profile. The full campaign is a separate planned body of work. If your book or menus differ, report the exact pack file and what you can see.
 
 ## Server problems
 

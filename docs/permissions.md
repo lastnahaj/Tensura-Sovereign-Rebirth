@@ -2,6 +2,8 @@
 
 **LuckPerms is the authority for permissions and ranks.**
 
+This page is a staff test plan. It does not list the current TSR playtime ranks, thresholds, perks, or entitlements. Ask staff for the realm's current rank rules through the [IGS network](https://infinitegamingservers.com/) and check the [network rules](https://infinitegamingservers.com/rules).
+
 ## Planned group model
 
 - default/player

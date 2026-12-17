@@ -10,15 +10,37 @@ from bs4 import BeautifulSoup
 import yaml
 
 ROOT = Path(__file__).resolve().parents[2]
-expected = ['Main page', 'Abilities', 'Races', 'Items', 'Blocks', 'Mobs', 'Biomes', 'Structures', 'Config', 'Commands', 'Mechanics']
+expected = ['Main page', 'Start Here', 'Abilities', 'Races', 'Items', 'Blocks', 'Mobs', 'Biomes', 'Structures', 'Config', 'Commands', 'Mechanics']
 nav = yaml.safe_load((ROOT / 'mkdocs.yml').read_text(encoding='utf-8'))['nav']
 assert [next(iter(item)) for item in nav] == expected, 'Unexpected top-level wiki navigation'
+assert nav[1]['Start Here'] == [
+    {'Install & Join': 'join.md'},
+    {'First Hour': 'getting-started.md'},
+    {'Teams & Claims': 'teams-and-claims.md'},
+    {'Troubleshooting': 'troubleshooting.md'},
+], 'Start Here navigation must expose the current player entry points'
 site = ROOT / 'site'
 home = BeautifulSoup((site / 'index.html').read_text(encoding='utf-8'), 'html.parser')
 assert [link.get_text(' ', strip=True) for link in home.select('.md-tabs__link')] == expected
+assert [link['href'] for link in home.select('.home-hero-actions a')][:2] == [
+    'join/', 'getting-started/',
+], 'Homepage must expose Install & Join and First Hour before browsing'
+join = BeautifulSoup((site / 'join/index.html').read_text(encoding='utf-8'), 'html.parser')
+join_content = join.select_one('.md-content__inner')
+join_links = {a['href'] for a in join_content.select('a[href]')}
+assert {
+    'https://www.curseforge.com/minecraft/modpacks/tensura-sovereign-rebirth/files/8833476',
+    'https://discord.gg/cYDhqDN82E', 'https://infinitegamingservers.com/rules',
+    '../getting-started/#your-first-hour',
+}.issubset(join_links), 'Public file, staff, rules or First Hour link missing'
+join_text = join_content.get_text(' ', strip=True)
+assert 'tsr.infinitegamingservers.com' in join_text and 'installed version or who can join' in join_text
 first_hour_cards = home.select('.homepage-first-hour > a')
 assert len(first_hour_cards) == 3 and all(card.select_one('img') for card in first_hour_cards), 'Homepage first-hour route lost its visual cards'
 getting_started = BeautifulSoup((site / 'getting-started/index.html').read_text(encoding='utf-8'), 'html.parser')
+assert len(getting_started.select('#your-first-hour')) == 1, 'First Hour must have one anchor target'
+first_step = getting_started.select_one('.first-hour-route article[data-step="1"] a')
+assert first_step and first_step['href'] == '../tensura-reference/core-mechanics/getting-started/', 'First character creation links to the wrong reference'
 assert Path(getting_started.select_one('.onboarding-hero > img')['src']).name == 'onboarding-realm-arrival.webp'
 assert Path(getting_started.select_one('#path-power > img')['src']).name == 'onboarding-character-paths.webp'
 assert Path(getting_started.select_one('#path-nation > img')['src']).name == 'onboarding-found-a-nation.webp'

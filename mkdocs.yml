@@ -80,6 +80,11 @@ extra:
 
 nav:
   - Main page: index.md
+  - Start Here:
+      - "Install & Join": join.md
+      - "First Hour": getting-started.md
+      - "Teams & Claims": teams-and-claims.md
+      - "Troubleshooting": troubleshooting.md
   - Abilities:
       - "Overview": tensura-reference/skills/index.md
       - "Intrinsic Skills": tensura-reference/skills/intrinsic/index.md
@@ -135,7 +140,6 @@ nav:
       - "Permissions": permissions.md
   - Commands: tensura-reference/commands/index.md
   - Mechanics:
-      - "Getting Started": getting-started.md
       - "Core Mechanics": tensura-reference/core-mechanics/index.md
       - Progression:
           - "Overview": progression-overview.md
@@ -146,7 +150,6 @@ nav:
           - "Ascension & Awakening": ascension-and-awakening.md
       - "Hyperbolic Chamber": hyperbolic-chamber.md
       - "Quests & Shop": quests-and-shop.md
-      - "Teams & Claims": teams-and-claims.md
       - Reference & project:
           - "Pack Overview": pack-overview.md
           - "Mod Guide Directory": mod-guide-directory/index.md
@@ -162,7 +165,6 @@ nav:
           - "Campaign": campaign.md
           - "Performance & Optimization": performance-and-optimization.md
           - "Backups & Recovery": backups-and-recovery.md
-          - "Troubleshooting": troubleshooting.md
           - "Quest Implementation": quest-implementation.md
           - "Compatibility Matrix": compatibility-matrix.md
           - "Mod Manifest": mod-manifest.md
