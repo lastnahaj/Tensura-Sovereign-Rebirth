@@ -42,9 +42,11 @@
     const item = document.createElement("li");
     item.className = "md-nav__item tsr-live-realm-item";
     item.innerHTML = `
+      <details class="tsr-live-realm-disclosure">
+        <summary>Realm status</summary>
       <section class="server-pulse server-pulse--rail" data-server-status data-server-address="tsr.infinitegamingservers.com" aria-labelledby="rail-realm-status-title">
         <div class="server-pulse-heading">
-          <p class="reference-eyebrow">Live realm</p>
+          <p class="reference-eyebrow" id="rail-realm-status-title">Live realm</p>
           <span class="server-state" data-status-label>Checking…</span>
         </div>
         <p class="server-address"><span>Join address</span><strong>tsr.infinitegamingservers.com</strong></p>
@@ -53,7 +55,7 @@
           <div><strong data-status-max>—</strong><span>Capacity</span></div>
           <div><strong data-status-version>—</strong><span>Version</span></div>
         </div>
-        <p class="server-message" id="rail-realm-status-title" data-status-message>Requesting the latest cached public server status.</p>
+        <p class="server-message" data-status-message>Requesting the latest cached public server status.</p>
         <ul class="server-player-list" data-status-players aria-label="Publicly reported online players"><li class="server-player-empty">Checking the public player sample…</li></ul>
         <div class="server-pulse-actions">
           <button type="button" data-copy-server>Copy server address</button>
@@ -61,7 +63,8 @@
           <span data-status-updated aria-live="polite"></span>
         </div>
         <p class="server-fine-print">Public status may be cached for five minutes. Names appear only when the server shares them.</p>
-      </section>`;
+      </section>
+      </details>`;
 
     const homeItem = navList.firstElementChild;
     homeItem?.classList.add("tsr-home-nav-item");
@@ -136,7 +139,7 @@
     setText(root, "[data-status-label]", "Online");
     setText(root, "[data-status-online]", String(players.online ?? 0));
     setText(root, "[data-status-max]", String(players.max ?? "—"));
-    setText(root, "[data-status-version]", payload.version || "Minecraft 1.21.1");
+    setText(root, "[data-status-version]", payload.version || "Not reported");
     setText(root, "[data-status-message]", "The realm is answering public Minecraft status requests.");
     renderPlayers(root, players);
   }

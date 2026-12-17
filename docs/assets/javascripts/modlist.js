@@ -63,6 +63,15 @@
       actions.appendChild(local);
     }
 
+    const projectId = mod.curseforge_project_id;
+    if (Number.isSafeInteger(projectId) && projectId > 0) {
+      const coverage = document.createElement("a");
+      coverage.href = `../mod-coverage/#project-${projectId}`;
+      coverage.textContent = "Wiki coverage";
+      coverage.setAttribute("aria-label", `Wiki coverage for ${mod.name}`);
+      actions.appendChild(coverage);
+    }
+
     const details = document.createElement("details");
     const summary = document.createElement("summary");
     summary.textContent = "Technical details";
@@ -79,11 +88,14 @@
     const grid = root.querySelector(".current-modlist-grid");
     const filters = root.querySelector(".current-modlist-filters");
     const input = root.querySelector(".current-modlist-search");
+    const controls = root.querySelector(".current-modlist-tools");
     const status = root.querySelector(".current-modlist-status");
     const empty = root.querySelector(".current-modlist-empty");
+    status.hidden = false;
 
     try {
-      const source = new URL(root.dataset.modlistSource, `${window.location.origin}/`);
+      const source = new URL(root.dataset.modlistSource, document.baseURI);
+      if (source.origin !== window.location.origin) throw new Error("Unexpected modlist source origin");
       const response = await fetch(source, { credentials: "same-origin" });
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       const snapshot = await response.json();
@@ -122,9 +134,10 @@
         filters.appendChild(button);
       });
       input.addEventListener("input", apply);
+      controls.hidden = false;
       apply();
     } catch (_) {
-      status.textContent = "The current modlist could not be loaded. Use the JSON snapshot link below.";
+      status.textContent = "The candidate search could not load. Use the static coverage map or exact JSON link below.";
       root.classList.add("has-error");
     }
   }

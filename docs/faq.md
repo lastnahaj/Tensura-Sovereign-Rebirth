@@ -2,7 +2,7 @@
 
 ## What is TSR?
 
-**Tensura: Sovereign Rebirth** is a Minecraft RPG/civilization modpack that connects Tensura character progression, evolving equipment, guilds, subordinates, settlement building, bosses, dimensions, prestige, and awakening into one curated progression model.
+**Tensura: Sovereign Rebirth** is a Minecraft RPG/civilization modpack that connects Tensura character progression, evolving equipment, subordinates, settlement building, bosses, dimensions, prestige, and awakening into one curated progression model.
 
 ## What is Tensura: Reincarnated?
 
@@ -18,7 +18,7 @@ The frozen mod set and its compatibility stack target NeoForge. TSR is not a Fab
 
 ## What does Version 1 Beta mean?
 
-It means the pack is in staged assembly and validation. Core Tensura, civilization/magic, gear, forging, backpacks, storage, and terminal systems have recorded runtime passes. Later world, multiplayer, client, performance, export, campaign, and release-candidate gates remain incomplete.
+The public **Beta V2** file is available from CurseForge. The [September candidate](mod-coverage.md) and recorded startup tests are separate snapshots. To connect, use [Install & Join](join.md) and get the current realm requirements from staff.
 
 ## Is Apotheosis included?
 
@@ -28,9 +28,9 @@ No. [Gear Evolution](gear-evolution.md) is the authoritative equipment progressi
 
 No. Sophisticated Storage owns physical storage, Sophisticated Backpacks owns personal storage, and Tom's is retained only for terminal and wireless access.
 
-## Why is a Nightmare utility library present if Nightmare content is excluded?
+## Are Nightmare Utils and TR: Nightmare the same mod? {#why-is-a-nightmare-utility-library-present-if-nightmare-content-is-excluded}
 
-Tensura x MineColonies requires Nightmare Utils as a dependency. The library is included only to satisfy that integration. Its autocast, trading, spawn-profile, and skill-reward systems are disabled, and its test skills are excluded from Skill Books rewards.
+No. Nightmare Utils serves as a dependency in the recorded MineColonies integration. The September snapshot separately lists the **TR: Nightmare** content mod. A previous library-only setup does not establish which Nightmare content is playable now.
 
 ## How does EP work?
 
@@ -54,7 +54,7 @@ Sophisticated Backpacks owns personal storage; Sophisticated Storage owns physic
 
 ## How do quests work? Is the campaign finished?
 
-FTB Quests owns the planned eight-act handcrafted campaign, while SlimeThrone owns its separate repeatable/prestige ecosystem. The handcrafted quest files do not yet exist in tracked pack source, so the campaign is **Planned**, not implemented. See [Campaign](campaign.md).
+FTB Quests owns the planned handcrafted campaign, while SlimeThrone owns a separate repeatable/prestige system. [Quests, Shops & Banking](quests-and-shop.md#which-quest-count) separates the quest records shipped in public Beta V2, the older eight-quest smoke-test profile, and the full campaign target. None establishes the live realm's quest count.
 
 ## Is MineColonies required?
 
@@ -66,7 +66,7 @@ No. Base bosses, external boss branches, and optional candidates remain distinct
 
 ## How does multiplayer progression work?
 
-FTB Teams and Chunks own teams and claims; LuckPerms owns permissions; MineColonies owns settlements. Whether a condition is personal, team-based, settlement-based, or server-wide must be verified during quest capability and multiplayer testing.
+See [Teams & Claims](teams-and-claims.md) for your first shared build or [First Colony](first-colony.md) for NPC settlements. The permissions design uses LuckPerms, but player access, group rewards, and quest ownership depend on the realm's actual settings.
 
 ## Why not add every structure mod?
 

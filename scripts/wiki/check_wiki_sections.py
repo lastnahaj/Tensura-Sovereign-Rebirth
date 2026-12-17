@@ -10,21 +10,55 @@ from bs4 import BeautifulSoup
 import yaml
 
 ROOT = Path(__file__).resolve().parents[2]
-expected = ['Main page', 'Start Here', 'Abilities', 'Races', 'Items', 'Blocks', 'Mobs', 'Biomes', 'Structures', 'Config', 'Commands', 'Mechanics']
+expected = ['Main page', 'Start Here', 'Player Guides', 'Mod Inventory', 'Reference', 'Project & Admin']
 nav = yaml.safe_load((ROOT / 'mkdocs.yml').read_text(encoding='utf-8'))['nav']
 assert [next(iter(item)) for item in nav] == expected, 'Unexpected top-level wiki navigation'
 assert nav[1]['Start Here'] == [
     {'Install & Join': 'join.md'},
     {'First Hour': 'getting-started.md'},
     {'Teams & Claims': 'teams-and-claims.md'},
+    {'Find a Recipe': 'recipe-lookup.md'},
     {'Troubleshooting': 'troubleshooting.md'},
+    {'FAQ': 'faq.md'},
 ], 'Start Here navigation must expose the current player entry points'
+def navigation_paths(node):
+    if isinstance(node, str):
+        yield node
+    elif isinstance(node, list):
+        for item in node:
+            yield from navigation_paths(item)
+    elif isinstance(node, dict):
+        for item in node.values():
+            yield from navigation_paths(item)
+
+paths = list(navigation_paths(nav))
+assert len(paths) == len(set(paths)), 'A document appears twice in global navigation'
+assert nav[2]['Player Guides'][0] == {'Guide Directory': 'mod-guide-directory/index.md'}
+assert nav[3]['Mod Inventory'][0] == {'Coverage Map': 'mod-coverage.md'}
+reference = list(navigation_paths(nav[4]))
+assert all(path.startswith(('tensura-reference/', 'mysticism-reference/')) for path in reference)
+assert {'tensura-reference/index.md', 'mysticism-reference/index.md'}.issubset(reference)
+
 site = ROOT / 'site'
 home = BeautifulSoup((site / 'index.html').read_text(encoding='utf-8'), 'html.parser')
 assert [link.get_text(' ', strip=True) for link in home.select('.md-tabs__link')] == expected
-assert [link['href'] for link in home.select('.home-hero-actions a')][:2] == [
-    'join/', 'getting-started/',
-], 'Homepage must expose Install & Join and First Hour before browsing'
+assert [link['href'] for link in home.select('.home-hero-actions a')] == [
+    'join/', 'getting-started/', 'mod-guide-directory/',
+], 'Homepage must expose Install & Join, First Hour and Player Guides'
+assert home.select_one('.home-edition-bar a')['href'] == 'mod-coverage/'
+assert home.select_one('.home-community-copy a')['href'] == 'join/'
+guide = BeautifulSoup((site / 'mod-guide-directory/index.html').read_text(encoding='utf-8'), 'html.parser')
+start_routes = {a['href'] for a in guide.select('.tsr-link-grid a')}
+assert start_routes == {'../recipe-lookup/', '../create-workshop/', '../mekanism-workshop/', '../first-colony/'}
+assert guide.select_one('.md-content__inner a[href="../mod-coverage/"]'), 'Player Guides lost the inventory route'
+candidate = BeautifulSoup((site / 'current-modlist/index.html').read_text(encoding='utf-8'), 'html.parser')
+assert candidate.select_one('.current-modlist')['data-modlist-source'] == '../assets/data/current-client-modlist.json'
+assert candidate.select_one('.current-modlist a[href="../mod-coverage/"]'), 'Candidate search must have a static fallback'
+quest_page = BeautifulSoup((site / 'quests-and-shop/index.html').read_text(encoding='utf-8'), 'html.parser')
+quest_text = quest_page.select_one('.md-content__inner').get_text(' ', strip=True)
+assert '179 quest records across 10 FTB Quests chapter files' in quest_text
+assert 'Neither that test nor the public archive establishes' in quest_text
+assert quest_page.select_one('#banking'), 'Banking guide should have a stable entry anchor'
 join = BeautifulSoup((site / 'join/index.html').read_text(encoding='utf-8'), 'html.parser')
 join_content = join.select_one('.md-content__inner')
 join_links = {a['href'] for a in join_content.select('a[href]')}
@@ -711,4 +745,4 @@ for query in mystic_command_data['self_queries']:
 assert len(mystic_command_article.select('.command-entry')) == 3 and mystic_command_article.select('details summary'), 'Command patterns or source disclosure missing'
 for fact in ('base value', 'Player', 'Moderator', 'Gamemaster', 'not live gameplay or permission tests'):
     assert fact in mystic_command_article.get_text(' ', strip=True), f'Command scope missing: {fact}'
-print('Wiki section checks passed: 11 navigation sections, populated directories, corrected media, source-backed stats and commands, and race configurations')
+print('Wiki section checks passed: six top-level navigation sections, player guide and inventory routes, scoped public quest and banking documentation, populated directories, corrected media, source-backed stats and commands, and race configurations')

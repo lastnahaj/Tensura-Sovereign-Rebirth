@@ -13,23 +13,24 @@
 
 **Tensura: Sovereign Rebirth (TSR)** is a curated Minecraft modpack project centered on Tensura: Reincarnated and designed as a connected RPG/civilization experience rather than a generic kitchen-sink pack.
 
-The project combines character evolution, skills, Great Sage, Gear Evolution, subordinates, guild progression, MineColonies nation building, Tensura-aware claims/teams, external boss scaling, dimensions, prestige, and long-term awakening progression.
+The project combines character evolution, skills, Great Sage, Gear Evolution, subordinates, MineColonies nation building, Tensura-aware claims/teams, external boss scaling, dimensions, prestige, and long-term awakening progression.
 
 ## Documentation
 
 - **Documentation site:** https://tsr.infinitegamingservers.com/
 - [Install & Join](docs/join.md)
 - [First Hour](docs/getting-started.md)
-- [Progression Overview](docs/progression-overview.md)
-- [Mod Manifest](docs/mod-manifest.md)
+- [Player Guides](docs/mod-guide-directory/index.md)
+- [Mod Inventory and coverage](docs/mod-coverage.md)
+- [Tensura Reference](docs/tensura-reference/index.md)
 - [Compatibility Matrix](docs/compatibility-matrix.md)
 - [Roadmap](docs/roadmap.md)
 
 ## Project status
 
-**Version 1 Beta — staged assembly**
+**Public Beta V2 is available on CurseForge.** It is separate from the September 20 candidate and the profile the IGS realm may be running. See [Install & Join](docs/join.md).
 
-The mod identities and major system ownership decisions are frozen. Runtime phases through core Tensura, civilization/magic, gear, forging, backpacks, physical storage, and terminal access have recorded passes. Later adventure, world, multiplayer, client, performance, export, and campaign gates remain staged or under validation.
+The project retains its original design freeze and records separate compatibility and runtime checks. A candidate artifact listing is not a gameplay or release guarantee.
 
 Current campaign target: **8 Acts · 32 Chapters · ~512 handcrafted FTB Quests**, in addition to SlimeThrone Extras' own repeatable/prestige systems.
 

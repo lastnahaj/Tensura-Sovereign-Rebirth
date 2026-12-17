@@ -17,17 +17,18 @@ def read_toml(path: Path) -> dict:
 
 
 nav = yaml.safe_load((ROOT / "mkdocs.yml").read_text(encoding="utf-8"))["nav"]
-mechanics = next(item["Mechanics"] for item in nav if "Mechanics" in item)
-progression = next(item["Progression"] for item in mechanics if isinstance(item, dict) and "Progression" in item)
-expected_pages = {
+guides = next(item["Player Guides"] for item in nav if "Player Guides" in item)
+character = next(item["Character & Progression"] for item in guides if "Character & Progression" in item)
+adventure = next(item["Adventure & Exploration"] for item in guides if "Adventure & Exploration" in item)
+expected_character_pages = {
     "progression-overview.md",
     "prestige-and-soul-grade.md",
     "quests-and-reincarnation-essence.md",
     "race-prestige-requirements.md",
-    "beyond-adventures.md",
     "ascension-and-awakening.md",
 }
-assert {next(iter(item.values())) for item in progression} == expected_pages, "Progression navigation is incomplete"
+assert expected_character_pages.issubset({next(iter(item.values())) for item in character}), "Progression navigation is incomplete"
+assert "beyond-adventures.md" in {next(iter(item.values())) for item in adventure}, "Beyond Adventures is missing from the adventure guides"
 
 skill_config = read_toml(ROOT / "pack/config/stextras/skill_lock_config.toml")
 prestige_config = read_toml(ROOT / "pack/config/stextras/prestige_config.toml")

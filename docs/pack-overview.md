@@ -1,6 +1,6 @@
 # Pack Overview
 
-TSR is organized around six connected progression pillars.
+TSR is designed around six connected progression pillars. For hands-on steps, use [Player Guides](mod-guide-directory/index.md). For version and project presence, use the [Mod Inventory](mod-coverage.md). Neither is a live realm contract.
 
 ## Character
 
@@ -12,11 +12,11 @@ TSR is organized around six connected progression pillars.
 
 ## Civilization
 
-**MineColonies + Tensura x MineColonies** turn settlement growth into nation progression, including Tensura-aware citizens, reputation, barriers, diplomacy, raids, and warfare features where testing confirms stability.
+**MineColonies and its Tensura integration** provide the planned settlement and nation systems. Start with [your first colony](first-colony.md). Citizen extensions, diplomacy, and warfare have separate testing and are not prerequisites for a first settlement.
 
 ## Adventure
 
-Beyond Adventures, Bosses' Rise, Legendary Monsters, Cataclysm, Mowzie's Mobs, Twilight Forest, The Aether, and the native Tensura boss layer form the playable beta's [adventure stack](bosses-and-dimensions.md). Individual encounter balance and long-form progression remain under validation.
+Beyond Adventures, Bosses' Rise, Legendary Monsters, Cataclysm, Mowzie's Mobs, Twilight Forest, The Aether, and the native Tensura boss layer are covered by the [adventure and boss guides](bosses-and-dimensions.md). Check inclusion in your profile; encounter balance, compatibility, and long-term progression are separate questions.
 
 ## Long-term progression
 
@@ -24,6 +24,6 @@ SlimeThrone Extras owns prestige, Soul Grade, racial prestige, and repeatable pr
 
 ## Multiplayer infrastructure
 
-LuckPerms, FTB Teams/Chunks/Quests, Tensura Compat: FTB, FTB Backups 3, spark, Chunky, and conservative server optimization are part of the server design. GriefLogger and its Tensura bridge remain outside the playable profile until their reproduced startup failure is resolved.
+LuckPerms, FTB Teams/Chunks/Quests, Tensura Compat: FTB, FTB Backups 3, spark, Chunky, and conservative server optimization are part of the historical server design. An older test profile excluded GriefLogger and its bridge after a startup failure. A client inventory does not establish what staff have installed on the live realm.
 
-Use the [Mod Guide Directory](mod-guide-directory/index.md) to find every player-facing system by role rather than by dependency name.
+The [coverage map](mod-coverage.md) also identifies which systems still lack safe, source-backed TSR instructions.

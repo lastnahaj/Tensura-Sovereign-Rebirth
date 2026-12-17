@@ -2,7 +2,7 @@
 
 <span class="tsr-status">Planned</span>
 
-TSR's handcrafted FTB Quests campaign targets **8 Acts**, **32 Chapters**, and approximately **512 authored quests**. The current tracked pack source does not yet contain the handcrafted campaign files, so none of those quest counts are presented as implemented.
+TSR's handcrafted FTB Quests campaign targets **8 Acts**, **32 Chapters**, and approximately **512 authored quests**. Those numbers are the full campaign target, not a shipped count. The public Beta V2 archive has a [separately measured quest inventory](quests-and-shop.md#which-quest-count). Presence in that archive does not establish full-campaign completion or live realm availability.
 
 ## Planned acts
 

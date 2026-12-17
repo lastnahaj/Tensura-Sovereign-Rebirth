@@ -25,7 +25,7 @@ TSR links missions and contracts to a world where every player can explore, find
 
 ## Missions and contracts
 
-**Beyond Adventures 1.1.9** is active in the tested client and server profile. It adds progressive missions, contract mechanics, currency, and mission rewards that can interact with Tensura progression. TSR disables companion-skill terrain griefing and keeps the complete reward economy under beta review.
+**Beyond Adventures 1.1.9** was present in the recorded tested client and server profile. It adds progressive missions, contract mechanics, currency, and mission rewards that can interact with Tensura progression. TSR disables companion-skill terrain griefing and keeps the complete reward economy under beta review.
 
 The authored FTB campaign remains a separate guided path. Beyond Adventures supplies repeatable or system-driven adventure content; it does not replace TSR's campaign structure.
 
@@ -64,4 +64,4 @@ The authored FTB campaign remains a separate guided path. Beyond Adventures supp
 6. Return to [Bosses & Dimensions](../bosses-and-dimensions.md) or the [Structure Index](../structures.md) for encounter status.
 
 ??? warning "Verified scope"
-    The assembled profile starts with these systems installed, and Beyond Adventures has an explicit clean start/save/restart record. Final Waystones costs, every Lootr container integration, large-radius biome-search performance, and full mission reward balance remain under validation.
+    An earlier assembled profile started with these systems installed, and Beyond Adventures has a clean start/save/restart record for that profile. These results do not establish what is enabled on the live realm. Final Waystones costs, every Lootr container integration, large-radius biome-search performance, and full mission reward balance remain under validation.

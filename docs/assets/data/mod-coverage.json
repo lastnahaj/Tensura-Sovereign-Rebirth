@@ -1,0 +1,2619 @@
+{
+  "schema": 1,
+  "candidate_sha256": "20aad0568b609a6d0ef252fe49b155b52b5538294428224f54f45ab3f39b8249",
+  "v2": {
+    "source": "https://www.curseforge.com/minecraft/modpacks/tensura-sovereign-rebirth/files/8833476",
+    "archive_sha256": "77a7644c32eb71fa6a89d8cee7fb3f2b01fb957451761841b06281e05556d9a7",
+    "manifest_sha256": "a5f1187f69529ce2da2b2888c27829ee98a6ed5cc667b4d851027274f38d60ad",
+    "modlist_sha256": "e67732535a854a148e6bd354c535f4636c116ca2849b514b43527ebc3f47f88a",
+    "other_manifest_pairs": [
+      [
+        326818,
+        8050237
+      ],
+      [
+        422346,
+        8294972
+      ],
+      [
+        453763,
+        7670377
+      ],
+      [
+        813608,
+        8304652
+      ],
+      [
+        860903,
+        8386978
+      ],
+      [
+        861241,
+        8624072
+      ],
+      [
+        918450,
+        8774930
+      ],
+      [
+        990406,
+        6105679
+      ],
+      [
+        993307,
+        6551653
+      ],
+      [
+        1006193,
+        7412331
+      ],
+      [
+        1089090,
+        8426306
+      ],
+      [
+        1144514,
+        8160840
+      ],
+      [
+        1159273,
+        7402610
+      ],
+      [
+        1168746,
+        6038004
+      ],
+      [
+        1199126,
+        7033382
+      ],
+      [
+        1210672,
+        6250733
+      ],
+      [
+        1213112,
+        6263455
+      ],
+      [
+        1235879,
+        7831697
+      ],
+      [
+        1241067,
+        7331462
+      ],
+      [
+        1245625,
+        7304781
+      ],
+      [
+        1246761,
+        6440211
+      ],
+      [
+        1248163,
+        8612265
+      ],
+      [
+        1278274,
+        7212275
+      ],
+      [
+        1281029,
+        8245230
+      ],
+      [
+        1304196,
+        6952905
+      ],
+      [
+        1321417,
+        6947563
+      ],
+      [
+        1323662,
+        8613790
+      ],
+      [
+        1334599,
+        8302018
+      ],
+      [
+        1341581,
+        6965915
+      ],
+      [
+        1342344,
+        6976125
+      ],
+      [
+        1345757,
+        6989654
+      ],
+      [
+        1346132,
+        7999513
+      ],
+      [
+        1348001,
+        7002026
+      ],
+      [
+        1382940,
+        7285186
+      ],
+      [
+        1385680,
+        8734417
+      ],
+      [
+        1394985,
+        7277317
+      ],
+      [
+        1417298,
+        7399865
+      ],
+      [
+        1496780,
+        7822128
+      ],
+      [
+        1511669,
+        7959675
+      ],
+      [
+        1526912,
+        8000714
+      ],
+      [
+        1531576,
+        8026918
+      ],
+      [
+        1543547,
+        8182224
+      ],
+      [
+        1553651,
+        8432757
+      ],
+      [
+        1555716,
+        8154722
+      ],
+      [
+        1560461,
+        8178904
+      ],
+      [
+        1674019,
+        8765371
+      ]
+    ],
+    "chapter_quest_counts": {
+      "beyond_this_world.snbt": 8,
+      "birth_of_a_nation.snbt": 8,
+      "minecolonies.snbt": 76,
+      "monsters_among_monsters.snbt": 8,
+      "paths_of_power.snbt": 8,
+      "reincarnated.snbt": 8,
+      "sovereign_rebirth.snbt": 8,
+      "the_harvest_festival.snbt": 8,
+      "welcome_otherworlder.snbt": 8,
+      "when_dungeons_arise.snbt": 39
+    }
+  },
+  "projects": [
+    {
+      "project": 60089,
+      "v2_file": 5637846,
+      "topic": "Discovery",
+      "status": "Field note",
+      "page": null,
+      "note": "Try one drag gesture on a spare stack before sorting important items."
+    },
+    {
+      "project": 227639,
+      "v2_file": 7797302,
+      "topic": "World",
+      "status": "Context",
+      "page": "bosses-and-dimensions.md",
+      "note": "Check the visible progression gate before entering a new area. Additional village and boss mods are separate."
+    },
+    {
+      "project": 228525,
+      "v2_file": 7606240,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: bookshelf-neoforge-1.21.1-21.1.81.jar"
+    },
+    {
+      "project": 233071,
+      "v2_file": 8697050,
+      "topic": "Discovery",
+      "status": "Field note",
+      "page": null,
+      "note": "Try a small recipe first and check the grid before rotating or clearing larger batches."
+    },
+    {
+      "project": 235577,
+      "v2_file": 8163135,
+      "topic": "Discovery",
+      "status": "Field note",
+      "page": null,
+      "note": "Keep valuables out of the trash slot. Test the interface with an expendable item first."
+    },
+    {
+      "project": 237664,
+      "v2_file": 7034259,
+      "topic": "Production",
+      "status": "Field note",
+      "page": null,
+      "note": "Check the furnace tier and accepted fuel before connecting automated input."
+    },
+    {
+      "project": 238086,
+      "v2_file": 8715199,
+      "topic": "Operations",
+      "status": "Technical",
+      "page": "forging-and-metalworks.md",
+      "note": "For a missing output, compare recipe IDs and enabled data or script packs against the matching build. Check reload logs."
+    },
+    {
+      "project": 238222,
+      "v2_file": 8392171,
+      "topic": "Discovery",
+      "status": "Guide",
+      "page": "recipe-lookup.md",
+      "note": "With EMI installed, a single shared recipe list can be expected. Check which viewer handles the keys."
+    },
+    {
+      "project": 241160,
+      "v2_file": 5623547,
+      "topic": "Operations",
+      "status": "Technical",
+      "page": null,
+      "note": "Record portal coordinates and both dimensions when checking return travel in a test world."
+    },
+    {
+      "project": 241895,
+      "v2_file": 8163148,
+      "topic": "Building",
+      "status": "Field note",
+      "page": null,
+      "note": "Test which half of a double slab is selected on a disposable block before editing a finished build."
+    },
+    {
+      "project": 242195,
+      "v2_file": 7336064,
+      "topic": "Production",
+      "status": "Field note",
+      "page": null,
+      "note": "Read each block's interaction notes and test one on your own land before including it in a public path."
+    },
+    {
+      "project": 242998,
+      "v2_file": 7935618,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: silent-lib-1.21.1-neoforge-10.6.0.jar"
+    },
+    {
+      "project": 243121,
+      "v2_file": 8420966,
+      "topic": "Building",
+      "status": "Field note",
+      "page": null,
+      "note": "Confirm the feature is enabled in the actual pack. Do not assume every upstream module is available."
+    },
+    {
+      "project": 245506,
+      "v2_file": 8138370,
+      "topic": "Settlements",
+      "status": "Guide",
+      "page": "first-colony.md",
+      "note": "Check your team's claim and the proposed colony footprint before confirming the site."
+    },
+    {
+      "project": 245755,
+      "v2_file": 8645538,
+      "topic": "World",
+      "status": "Context",
+      "page": "adventure-travel-and-loot/index.md#unlocking-travel",
+      "note": "Activate a destination first. Check the cost shown before travelling."
+    },
+    {
+      "project": 248787,
+      "v2_file": 7854442,
+      "topic": "Discovery",
+      "status": "Field note",
+      "page": null,
+      "note": "Compare the hunger preview and saturation display before choosing expedition food."
+    },
+    {
+      "project": 250398,
+      "v2_file": 6085646,
+      "topic": "Discovery",
+      "status": "Field note",
+      "page": null,
+      "note": "Search by action or key in Controls. Resolve conflicts before assuming a feature is absent."
+    },
+    {
+      "project": 250419,
+      "v2_file": 8693034,
+      "topic": "Discovery",
+      "status": "Field note",
+      "page": null,
+      "note": "Read the enchantment description separately from the item's own modifiers."
+    },
+    {
+      "project": 250498,
+      "v2_file": 7760267,
+      "topic": "World",
+      "status": "Context",
+      "page": "bosses-and-dimensions.md",
+      "note": "Match the mob name to its own project. External boss status does not automatically count toward a Tensura objective."
+    },
+    {
+      "project": 252848,
+      "v2_file": 7892954,
+      "topic": "World",
+      "status": "Guide",
+      "page": "adventure-travel-and-loot/index.md#finding-biomes",
+      "note": "Choose a biome, not a structure. Reset the target before starting a second search."
+    },
+    {
+      "project": 254268,
+      "v2_file": 7197218,
+      "topic": "Production",
+      "status": "Field note",
+      "page": null,
+      "note": "Read the displayed area and server rules before depending on a single block for spawn control."
+    },
+    {
+      "project": 255308,
+      "v2_file": 7043502,
+      "topic": "World",
+      "status": "Context",
+      "page": "bosses-and-dimensions.md",
+      "note": "Confirm a way back before visiting. Deep Aether and Aether Villages are separate addons."
+    },
+    {
+      "project": 256717,
+      "v2_file": 5623731,
+      "topic": "Operations",
+      "status": "Technical",
+      "page": "performance-and-optimization.md",
+      "note": "When testing experience pickup, compare the total gained, not the number of visible orbs."
+    },
+    {
+      "project": 263420,
+      "v2_file": 8449819,
+      "topic": "Discovery",
+      "status": "Field note",
+      "page": null,
+      "note": "Check the minimap's dimension and overlay toggles before changing a team claim."
+    },
+    {
+      "project": 268560,
+      "v2_file": 7904058,
+      "topic": "Production",
+      "status": "Guide",
+      "page": "mekanism-workshop.md",
+      "note": "Put redstone in the infusion slot, not the energy slot, before adding an osmium ingot."
+    },
+    {
+      "project": 268566,
+      "v2_file": 7904061,
+      "topic": "Production",
+      "status": "Guide",
+      "page": "mekanism-workshop.md",
+      "note": "Orient the Heat Generator's front output toward the Infuser and confirm the energy gauge rises."
+    },
+    {
+      "project": 283644,
+      "v2_file": 8463693,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: Placebo-1.21.1-9.9.2.jar"
+    },
+    {
+      "project": 289412,
+      "v2_file": 8730556,
+      "topic": "Settlements",
+      "status": "Guide",
+      "page": "quests-and-shop.md#start-act-0-in-public-beta-v2",
+      "note": "Read the task type and current team progress before trying to turn in items."
+    },
+    {
+      "project": 297039,
+      "v2_file": 8095210,
+      "topic": "Production",
+      "status": "Context",
+      "page": "forging-and-metalworks.md",
+      "note": "The earlier baseline disables starter blueprints. Check your current quest and recipe before relying on a free kit."
+    },
+    {
+      "project": 298744,
+      "v2_file": 8610535,
+      "topic": "Settlements",
+      "status": "Context",
+      "page": "first-colony.md",
+      "note": "Check the outline and orientation in the placement preview before giving the builder resources."
+    },
+    {
+      "project": 303278,
+      "v2_file": 5783614,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: multipiston-1.2.51-1.21.1-snapshot.jar"
+    },
+    {
+      "project": 306770,
+      "v2_file": 7730942,
+      "topic": "Discovery",
+      "status": "Field note",
+      "page": null,
+      "note": "Check which in-game book belongs to the project you are researching. The book framework is shared."
+    },
+    {
+      "project": 309516,
+      "v2_file": null,
+      "topic": "World",
+      "status": "Field note",
+      "page": null,
+      "note": "Not listed in Beta V2. If your profile includes a bounty board, check the timer before taking a task."
+    },
+    {
+      "project": 309927,
+      "v2_file": 6529130,
+      "topic": "Discovery",
+      "status": "Field note",
+      "page": null,
+      "note": "Use an available accessory slot matching the item's tooltip. Not every accessory fits every slot."
+    },
+    {
+      "project": 312353,
+      "v2_file": 8683747,
+      "topic": "Character",
+      "status": "Field note",
+      "page": null,
+      "note": "Check the accessory slot on the item before using instructions for Relics or Ancient Artifacts."
+    },
+    {
+      "project": 314906,
+      "v2_file": 8791113,
+      "topic": "Settlements",
+      "status": "Guide",
+      "page": "teams-and-claims.md#claim-your-first-chunk",
+      "note": "Check the map owner after claiming. Claiming and force loading are different actions."
+    },
+    {
+      "project": 317780,
+      "v2_file": 8698659,
+      "topic": "Discovery",
+      "status": "Field note",
+      "page": null,
+      "note": "Check the selected dimension before setting a return waypoint on the full-screen map."
+    },
+    {
+      "project": 324717,
+      "v2_file": 8591319,
+      "topic": "Discovery",
+      "status": "Field note",
+      "page": null,
+      "note": "Check the overlay toggle and your current information unlocks before reporting a missing tooltip."
+    },
+    {
+      "project": 326652,
+      "v2_file": 8749806,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: cupboard-1.21.1-4.1.jar"
+    },
+    {
+      "project": 328085,
+      "v2_file": 7963363,
+      "topic": "Production",
+      "status": "Guide",
+      "page": "create-workshop.md",
+      "note": "Trace a single drive line from its source. Check rotation and available capacity before extending it."
+    },
+    {
+      "project": 335493,
+      "v2_file": 7413010,
+      "topic": "Client",
+      "status": "Technical",
+      "page": null,
+      "note": "Compare foreground and background frame rates separately when diagnosing an apparent frame cap."
+    },
+    {
+      "project": 342584,
+      "v2_file": 8341460,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: collective-1.21.1-8.39.jar"
+    },
+    {
+      "project": 348521,
+      "v2_file": 5729127,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: cloth-config-15.0.140-neoforge.jar"
+    },
+    {
+      "project": 351264,
+      "v2_file": 8335665,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: kotlinforforge-5.12.0-all.jar"
+    },
+    {
+      "project": 351441,
+      "v2_file": 6409785,
+      "topic": "Discovery",
+      "status": "Field note",
+      "page": null,
+      "note": "Compare the pickup notice with the actual inventory count before reporting a missing item."
+    },
+    {
+      "project": 351725,
+      "v2_file": 7627896,
+      "topic": "Building",
+      "status": "Field note",
+      "page": null,
+      "note": "Preview a short span and both approaches before measuring the full bridge."
+    },
+    {
+      "project": 352039,
+      "v2_file": 6494399,
+      "topic": "Building",
+      "status": "Field note",
+      "page": null,
+      "note": "Test the ridge and corner pieces before committing to the full roof pitch."
+    },
+    {
+      "project": 354339,
+      "v2_file": 6546293,
+      "topic": "Operations",
+      "status": "Technical",
+      "page": null,
+      "note": "Check the effective data-pack list and load order rather than assuming a file in the directory was loaded."
+    },
+    {
+      "project": 359540,
+      "v2_file": 7255584,
+      "topic": "Building",
+      "status": "Field note",
+      "page": null,
+      "note": "Preview the footprint and leave a clear approach beside the furniture."
+    },
+    {
+      "project": 361276,
+      "v2_file": 8695784,
+      "topic": "World",
+      "status": "Guide",
+      "page": "adventure-travel-and-loot/index.md#shared-structure-loot",
+      "note": "Open a supported container yourself. Leave the block intact so others can use their own loot."
+    },
+    {
+      "project": 363363,
+      "v2_file": 7895926,
+      "topic": "Client",
+      "status": "Technical",
+      "page": null,
+      "note": "Check whether the specific sound is muted before raising the master volume."
+    },
+    {
+      "project": 363569,
+      "v2_file": 7317672,
+      "topic": "Building",
+      "status": "Field note",
+      "page": null,
+      "note": "Check the connected window pattern with a two-block sample first."
+    },
+    {
+      "project": 368293,
+      "v2_file": 8688394,
+      "topic": "World",
+      "status": "Context",
+      "page": "structures.md",
+      "note": "Identify the structure family as well as the biome. A familiar silhouette may have more than one variant."
+    },
+    {
+      "project": 368825,
+      "v2_file": 8362286,
+      "topic": "Discovery",
+      "status": "Field note",
+      "page": null,
+      "note": "Test one transfer with a personal chest before relying on shortcuts in a shared inventory."
+    },
+    {
+      "project": 378609,
+      "v2_file": 8501301,
+      "topic": "Production",
+      "status": "Context",
+      "page": "storage-and-logistics.md",
+      "note": "Check the physical storage connection and distance before assuming a wireless terminal is empty."
+    },
+    {
+      "project": 378646,
+      "v2_file": 7618651,
+      "topic": "Building",
+      "status": "Field note",
+      "page": null,
+      "note": "Test door swing, hinges and headroom in a sample opening."
+    },
+    {
+      "project": 386134,
+      "v2_file": 8231400,
+      "topic": "Settlements",
+      "status": "Field note",
+      "page": null,
+      "note": "Check the active keybind and selection outline before mining. Stop if the selection crosses a claim."
+    },
+    {
+      "project": 388172,
+      "v2_file": 8350073,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: geckolib-neoforge-1.21.1-4.9.2.jar"
+    },
+    {
+      "project": 388800,
+      "v2_file": 6794589,
+      "topic": "Production",
+      "status": "Field note",
+      "page": null,
+      "note": "If ingredients produce more than one result, check the selected output before crafting a full stack."
+    },
+    {
+      "project": 393149,
+      "v2_file": 7115350,
+      "topic": "Client",
+      "status": "Technical",
+      "page": null,
+      "note": "Compare custom runic text with a standard interface label when checking font visibility."
+    },
+    {
+      "project": 394468,
+      "v2_file": 8756580,
+      "topic": "Client",
+      "status": "Technical",
+      "page": null,
+      "note": "Compare frame times from the same viewpoint and check the graphics preset before diagnosing server tick lag."
+    },
+    {
+      "project": 396234,
+      "v2_file": 7864177,
+      "topic": "Client",
+      "status": "Technical",
+      "page": null,
+      "note": "Check whether the text uses a cipher typeface before reporting corrupted characters."
+    },
+    {
+      "project": 398521,
+      "v2_file": 8672744,
+      "topic": "Production",
+      "status": "Field note",
+      "page": null,
+      "note": "Confirm the recipe station before preparing food. A cutting board and a cooking pot do different jobs."
+    },
+    {
+      "project": 400933,
+      "v2_file": 7256148,
+      "topic": "Building",
+      "status": "Field note",
+      "page": null,
+      "note": "Preview top and bottom placement before covering an access shaft."
+    },
+    {
+      "project": 401648,
+      "v2_file": 5873258,
+      "topic": "Discovery",
+      "status": "Field note",
+      "page": null,
+      "note": "For a debug display issue, check the visible overlay settings and hide coordinates before sharing a screenshot."
+    },
+    {
+      "project": 404183,
+      "v2_file": 8503446,
+      "topic": "World",
+      "status": "Field note",
+      "page": null,
+      "note": "Check which eye the frame still needs before collecting duplicate eyes."
+    },
+    {
+      "project": 404465,
+      "v2_file": 8569579,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: ftb-library-neoforge-2101.1.35.jar"
+    },
+    {
+      "project": 404468,
+      "v2_file": 8724782,
+      "topic": "Settlements",
+      "status": "Guide",
+      "page": "teams-and-claims.md#check-your-team-first",
+      "note": "Check team ownership and membership before anyone claims the shared site."
+    },
+    {
+      "project": 410295,
+      "v2_file": 5453385,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: konkrete_neoforge_1.9.9_MC_1.21.jar"
+    },
+    {
+      "project": 410811,
+      "v2_file": 8442866,
+      "topic": "Settlements",
+      "status": "Field note",
+      "page": null,
+      "note": "Use the server's available command suggestions. A client listing grants no home, warp or teleport permission."
+    },
+    {
+      "project": 412082,
+      "v2_file": 8682869,
+      "topic": "Building",
+      "status": "Field note",
+      "page": null,
+      "note": "Read the block's interaction tooltip before using it in a shared build."
+    },
+    {
+      "project": 416089,
+      "v2_file": null,
+      "topic": "Settlements",
+      "status": "Field note",
+      "page": null,
+      "note": "Not listed in Beta V2. A client binding does not prove the realm offers voice chat."
+    },
+    {
+      "project": 416294,
+      "v2_file": 7104526,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: rhino-2101.2.7-build.81.jar"
+    },
+    {
+      "project": 419699,
+      "v2_file": 8492726,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: architectury-13.0.11-neoforge.jar"
+    },
+    {
+      "project": 422301,
+      "v2_file": 8687841,
+      "topic": "Production",
+      "status": "Context",
+      "page": "storage-and-logistics.md",
+      "note": "Check a spare backpack's contents before and after applying an upgrade."
+    },
+    {
+      "project": 429235,
+      "v2_file": 7524151,
+      "topic": "Operations",
+      "status": "Technical",
+      "page": "performance-and-optimization.md",
+      "note": "Measure memory after the same world has settled. A launcher allocation is not a usage reading."
+    },
+    {
+      "project": 438332,
+      "v2_file": 5546996,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: supermartijn642configlib-1.1.8-neoforge-mc1.21.jar"
+    },
+    {
+      "project": 439890,
+      "v2_file": 8664915,
+      "topic": "Production",
+      "status": "Field note",
+      "page": null,
+      "note": "Check the input and output types in the actual recipe before linking a rotating shaft to an energy system."
+    },
+    {
+      "project": 441647,
+      "v2_file": 8349218,
+      "topic": "Building",
+      "status": "Field note",
+      "page": null,
+      "note": "Test one frame and its cover material before making a full wall."
+    },
+    {
+      "project": 442508,
+      "v2_file": 7150870,
+      "topic": "World",
+      "status": "Context",
+      "page": "structures.md",
+      "note": "Check whether the quest names a specific dungeon. Entering a different large structure may not count."
+    },
+    {
+      "project": 445274,
+      "v2_file": 8158315,
+      "topic": "Character",
+      "status": "Field note",
+      "page": null,
+      "note": "Check the relic's own tooltip and slot. Its name does not imply an EP bonus."
+    },
+    {
+      "project": 448233,
+      "v2_file": 8287097,
+      "topic": "Client",
+      "status": "Technical",
+      "page": null,
+      "note": "If an entity vanishes only behind a wall, compare the same scene from another viewpoint."
+    },
+    {
+      "project": 450659,
+      "v2_file": 5937999,
+      "topic": "World",
+      "status": "Field note",
+      "page": null,
+      "note": "Check where the vessel can be placed and safely recovered before transporting supplies."
+    },
+    {
+      "project": 453925,
+      "v2_file": 7308338,
+      "topic": "Building",
+      "status": "Field note",
+      "page": null,
+      "note": "Check the corner connections between fences and walls before fitting the perimeter."
+    },
+    {
+      "project": 454372,
+      "v2_file": 8623666,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: supermartijn642corelib-1.1.24-neoforge-mc1.21.jar"
+    },
+    {
+      "project": 455508,
+      "v2_file": 8242804,
+      "topic": "Client",
+      "status": "Technical",
+      "page": null,
+      "note": "Check the selected shader pack and compare the same scene with shaders off in a spare profile."
+    },
+    {
+      "project": 455585,
+      "v2_file": null,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Not listed in Beta V2. Match this library to the requesting mod in the candidate rather than adding it to an older profile."
+    },
+    {
+      "project": 456956,
+      "v2_file": 5813117,
+      "topic": "Building",
+      "status": "Field note",
+      "page": null,
+      "note": "Use the precise block variant in recipe search to identify which workbench it needs."
+    },
+    {
+      "project": 457570,
+      "v2_file": 7276577,
+      "topic": "Operations",
+      "status": "Technical",
+      "page": null,
+      "note": "Distinguish a local configuration screen from the authoritative settings on a dedicated server."
+    },
+    {
+      "project": 470193,
+      "v2_file": 7367221,
+      "topic": "Operations",
+      "status": "Technical",
+      "page": null,
+      "note": "Record which connection phase fails and whether a matching client can reconnect. Keep addresses and tokens private."
+    },
+    {
+      "project": 491794,
+      "v2_file": 7892943,
+      "topic": "World",
+      "status": "Field note",
+      "page": null,
+      "note": "Search for a structure with this compass. Use Nature's Compass for a biome instead."
+    },
+    {
+      "project": 495476,
+      "v2_file": 8251525,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: PuzzlesLib-v21.1.52-1.21.1-NeoForge.jar"
+    },
+    {
+      "project": 499980,
+      "v2_file": 8749776,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: moonlight-1.21.1-3.5.2-neoforge.jar"
+    },
+    {
+      "project": 502372,
+      "v2_file": 7304075,
+      "topic": "Building",
+      "status": "Field note",
+      "page": null,
+      "note": "Check how the chosen lamp mounts before placing supports throughout the room."
+    },
+    {
+      "project": 508933,
+      "v2_file": 8389148,
+      "topic": "Client",
+      "status": "Technical",
+      "page": null,
+      "note": "Compare the distant view with nearby loaded terrain. A missing distant mesh is not proof of a deleted chunk."
+    },
+    {
+      "project": 509285,
+      "v2_file": 7943181,
+      "topic": "Building",
+      "status": "Field note",
+      "page": null,
+      "note": "Check the exact decorative metal and finished block count before scaling up."
+    },
+    {
+      "project": 513688,
+      "v2_file": 8222737,
+      "topic": "World",
+      "status": "Context",
+      "page": "world-generation.md",
+      "note": "Compare the expected biome in new terrain. Old chunks can preserve a different generation profile."
+    },
+    {
+      "project": 515631,
+      "v2_file": 8563650,
+      "topic": "Character",
+      "status": "Field note",
+      "page": null,
+      "note": "Check that the ability belongs to Elite Tensura before using a base skill table. No shared unlock rule is assumed."
+    },
+    {
+      "project": 522992,
+      "v2_file": 7541336,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: blockui-1.0.209-1.21.1.jar",
+      "v2_alias": "BlockUI"
+    },
+    {
+      "project": 527361,
+      "v2_file": 7789217,
+      "topic": "Building",
+      "status": "Field note",
+      "page": null,
+      "note": "Confirm both the block shape and requested material on the Builder's list before producing a batch."
+    },
+    {
+      "project": 531761,
+      "v2_file": 8645517,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: balm-neoforge-1.21.1-21.0.65.jar"
+    },
+    {
+      "project": 532610,
+      "v2_file": 6785734,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: owo-lib-neoforge-0.12.15.5-beta.1+1.21.jar"
+    },
+    {
+      "project": 535489,
+      "v2_file": 7032247,
+      "topic": "Client",
+      "status": "Technical",
+      "page": null,
+      "note": "Compare the same sound in open space and inside the room before changing the global volume."
+    },
+    {
+      "project": 548115,
+      "v2_file": 5665477,
+      "topic": "Operations",
+      "status": "Technical",
+      "page": null,
+      "note": "When timing changes, compare a small redstone circuit in a disposable world before adjusting the main build."
+    },
+    {
+      "project": 551586,
+      "v2_file": 8706841,
+      "topic": "World",
+      "status": "Context",
+      "page": "bosses-and-dimensions.md",
+      "note": "Check the source boss and separate dimension addon. One project does not establish an entry route for the other."
+    },
+    {
+      "project": 558998,
+      "v2_file": 8301793,
+      "topic": "Building",
+      "status": "Field note",
+      "page": null,
+      "note": "Inspect the input block and selected output before converting a full stack."
+    },
+    {
+      "project": 568563,
+      "v2_file": 7930620,
+      "topic": "Client",
+      "status": "Technical",
+      "page": null,
+      "note": "If the model looks right but the skin does not, check the texture pack and variant settings."
+    },
+    {
+      "project": 570073,
+      "v2_file": 5973188,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: resourcefullib-neoforge-1.21-3.0.12.jar"
+    },
+    {
+      "project": 570630,
+      "v2_file": 8009262,
+      "topic": "Operations",
+      "status": "Technical",
+      "page": null,
+      "note": "If a drop is absent, compare the current loot rules and conditions rather than searching only crafting recipes."
+    },
+    {
+      "project": 580555,
+      "v2_file": 8081408,
+      "topic": "Discovery",
+      "status": "Guide",
+      "page": "recipe-lookup.md",
+      "note": "Search for an output, check the category and then work backward through its ingredients."
+    },
+    {
+      "project": 580689,
+      "v2_file": 6640970,
+      "topic": "Connections",
+      "status": "Technical",
+      "page": null,
+      "note": "Check the source loot table first. A loot integration and a per-player container are separate features."
+    },
+    {
+      "project": 583345,
+      "v2_file": 6315149,
+      "topic": "Discovery",
+      "status": "Field note",
+      "page": null,
+      "note": "Compare a base Jade target with the modded block. Record which specific line is absent."
+    },
+    {
+      "project": 615134,
+      "v2_file": 6067146,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: badpackets-neo-0.8.2.jar"
+    },
+    {
+      "project": 618298,
+      "v2_file": 8687802,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: sophisticatedcore-1.21.1-1.4.89.2291.jar"
+    },
+    {
+      "project": 619025,
+      "v2_file": 8022425,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: manascore-neoforge-4.0.0.2.jar"
+    },
+    {
+      "project": 619320,
+      "v2_file": 8687896,
+      "topic": "Production",
+      "status": "Context",
+      "page": "storage-and-logistics.md",
+      "note": "Confirm the physical chest or barrel first, then check controller and terminal visibility."
+    },
+    {
+      "project": 620203,
+      "v2_file": 7584599,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: l2library-3.0.8.jar"
+    },
+    {
+      "project": 630104,
+      "v2_file": 8563409,
+      "topic": "Client",
+      "status": "Technical",
+      "page": null,
+      "note": "If a face disappears, compare adjacent blocks and viewing angle in the same location."
+    },
+    {
+      "project": 633823,
+      "v2_file": 8127603,
+      "topic": "Operations",
+      "status": "Technical",
+      "page": "forging-and-metalworks.md#almost-unified",
+      "note": "Check which material a recipe actually outputs. Two ingots with the same display name can have different IDs."
+    },
+    {
+      "project": 643695,
+      "v2_file": 8793360,
+      "topic": "Character",
+      "status": "Guide",
+      "page": "getting-started.md",
+      "note": "Choose a race, assign a skill and compare its resource costs before leaving shelter."
+    },
+    {
+      "project": 658587,
+      "v2_file": 7389814,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: player-animation-lib-forge-2.0.4+1.21.1.jar"
+    },
+    {
+      "project": 659011,
+      "v2_file": 8201775,
+      "topic": "World",
+      "status": "Field note",
+      "page": null,
+      "note": "Confirm entry and return requirements for the destination before committing your only equipment set."
+    },
+    {
+      "project": 659674,
+      "v2_file": 8547315,
+      "topic": "Production",
+      "status": "Field note",
+      "page": null,
+      "note": "Look for the cutting step and required tool before feeding an ingredient into an automated line."
+    },
+    {
+      "project": 659897,
+      "v2_file": 8047971,
+      "topic": "Client",
+      "status": "Technical",
+      "page": null,
+      "note": "If moving Create parts render incorrectly, compare the same contraption with shaders off first."
+    },
+    {
+      "project": 661293,
+      "v2_file": 7055149,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: SmartBrainLib-neoforge-1.21.1-1.16.11.jar"
+    },
+    {
+      "project": 667299,
+      "v2_file": 7437845,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar"
+    },
+    {
+      "project": 681783,
+      "v2_file": 7417271,
+      "topic": "Discovery",
+      "status": "Field note",
+      "page": null,
+      "note": "Check the loot source and its conditions separately from ordinary crafting recipes."
+    },
+    {
+      "project": 682567,
+      "v2_file": 5733955,
+      "topic": "Production",
+      "status": "Field note",
+      "page": null,
+      "note": "Check the output preview and cost before confirming any anvil operation."
+    },
+    {
+      "project": 686836,
+      "v2_file": 8360847,
+      "topic": "World",
+      "status": "Context",
+      "page": "world-generation.md",
+      "note": "Compare the same seed and terrain preset in a disposable test world, not an established settlement."
+    },
+    {
+      "project": 686911,
+      "v2_file": 8664218,
+      "topic": "Client",
+      "status": "Technical",
+      "page": null,
+      "note": "Reproduce a rendering fault in the same screen or scene before attributing it to server performance."
+    },
+    {
+      "project": 693313,
+      "v2_file": 7773534,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: Corgilib-NeoForge-1.21.1-5.0.0.9.jar"
+    },
+    {
+      "project": 695238,
+      "v2_file": 6186421,
+      "topic": "Operations",
+      "status": "Technical",
+      "page": null,
+      "note": "Test the first spawn in a new world. A returning player's saved location cannot verify a new spawn rule."
+    },
+    {
+      "project": 739970,
+      "v2_file": 6939681,
+      "topic": "Discovery",
+      "status": "Field note",
+      "page": null,
+      "note": "Verify the source mod and viewer are both loaded before expecting an integration tab.",
+      "v2_alias": "EMI Extra Integrations"
+    },
+    {
+      "project": 758349,
+      "v2_file": 7923864,
+      "topic": "Character",
+      "status": "Field note",
+      "page": null,
+      "note": "Check the item source before treating an L2 modifier as a Tensura skill."
+    },
+    {
+      "project": 790626,
+      "v2_file": 8459650,
+      "topic": "Operations",
+      "status": "Technical",
+      "page": "performance-and-optimization.md",
+      "note": "For a startup regression, compare matching profile logs and the first error before changing optimization settings."
+    },
+    {
+      "project": 827507,
+      "v2_file": 8688839,
+      "topic": "Settlements",
+      "status": "Field note",
+      "page": null,
+      "note": "Verify the style and building level in the preview. A matching hut name can still need different materials."
+    },
+    {
+      "project": 829380,
+      "v2_file": 8549840,
+      "topic": "Production",
+      "status": "Field note",
+      "page": null,
+      "note": "Compare the desired casing with the visible recipe. A matching color does not prove a material substitution works."
+    },
+    {
+      "project": 838411,
+      "v2_file": 8268988,
+      "topic": "Building",
+      "status": "Field note",
+      "page": null,
+      "note": "Check whether the recipe belongs to the expansion rather than the main Supplementaries project."
+    },
+    {
+      "project": 840873,
+      "v2_file": 8318257,
+      "topic": "Client",
+      "status": "Technical",
+      "page": null,
+      "note": "When a track changes, note the current biome and music volume before diagnosing a sound issue."
+    },
+    {
+      "project": 841890,
+      "v2_file": 8061947,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: athena-neoforge-1.21.1-4.0.6.jar"
+    },
+    {
+      "project": 844662,
+      "v2_file": 8063559,
+      "topic": "Client",
+      "status": "Technical",
+      "page": null,
+      "note": "When a creature's shape is wrong, compare the same model without a custom entity pack."
+    },
+    {
+      "project": 852465,
+      "v2_file": 7843283,
+      "topic": "World",
+      "status": "Field note",
+      "page": null,
+      "note": "Check the source label on Deep Aether items before using base Aether progression notes."
+    },
+    {
+      "project": 854949,
+      "v2_file": 8721879,
+      "topic": "Client",
+      "status": "Technical",
+      "page": null,
+      "note": "Check the active connected-texture pack and neighboring blocks before changing graphics settings.",
+      "v2_alias": "Fusion (Connected Textures)"
+    },
+    {
+      "project": 855414,
+      "v2_file": 8680204,
+      "topic": "Character",
+      "status": "Context",
+      "page": "magic.md",
+      "note": "Identify the spell source before comparing resource costs. The bridge and the base spellbook are different projects."
+    },
+    {
+      "project": 855821,
+      "v2_file": 8208530,
+      "topic": "World",
+      "status": "Field note",
+      "page": null,
+      "note": "This connects Aether and Twilight Forest content. Confirm both dimensions and the integration before planning a route."
+    },
+    {
+      "project": 858542,
+      "v2_file": 5831692,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: Searchables-neoforge-1.21.1-1.0.2.jar"
+    },
+    {
+      "project": 868922,
+      "v2_file": 8609662,
+      "topic": "Character",
+      "status": "Field note",
+      "page": null,
+      "note": "The V2 mod list names this project Woodwalkers. That does not restore the removed TensuraMorph and ReMorphed progression route.",
+      "v2_alias": "Woodwalkers"
+    },
+    {
+      "project": 871735,
+      "v2_file": 8208673,
+      "topic": "Production",
+      "status": "Field note",
+      "page": null,
+      "note": "Use the Twilight ingredient's recipe rather than assuming the Overworld equivalent works."
+    },
+    {
+      "project": 881778,
+      "v2_file": 8292303,
+      "topic": "Client",
+      "status": "Technical",
+      "page": null,
+      "note": "If a moving label is unreadable, record the source screen and active font pack."
+    },
+    {
+      "project": 882310,
+      "v2_file": 5721338,
+      "topic": "Discovery",
+      "status": "Field note",
+      "page": null,
+      "note": "Check the actual citizen or building window before relying on colony tooltip details."
+    },
+    {
+      "project": 885449,
+      "v2_file": 5872111,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: EpheroLib-1.21.1-NEO-FORGE-1.2.0.jar"
+    },
+    {
+      "project": 887484,
+      "v2_file": 7976140,
+      "topic": "Discovery",
+      "status": "Field note",
+      "page": null,
+      "note": "A saved marker is not the same as an activated waystone. Verify the destination in the travel interface.",
+      "v2_alias": "Xaero's Minimap & World Map - Waystones Compatibility [Forge & NeoForge]"
+    },
+    {
+      "project": 888624,
+      "v2_file": 8302843,
+      "topic": "Connections",
+      "status": "Field note",
+      "page": null,
+      "note": "Check the actual Create material rather than substituting another item with a similar texture."
+    },
+    {
+      "project": 889915,
+      "v2_file": 8653466,
+      "topic": "Connections",
+      "status": "Context",
+      "page": "teams-and-claims.md",
+      "note": "Check team membership and effective permissions independently of the compatibility module."
+    },
+    {
+      "project": 892382,
+      "v2_file": 8128039,
+      "topic": "World",
+      "status": "Field note",
+      "page": null,
+      "note": "Confirm you are looking in the End before using this structure family's name as a search term."
+    },
+    {
+      "project": 896746,
+      "v2_file": 8415430,
+      "topic": "Building",
+      "status": "Field note",
+      "page": null,
+      "note": "Test one decorated block before applying the same interaction across a protected build."
+    },
+    {
+      "project": 898746,
+      "v2_file": 8714994,
+      "topic": "Discovery",
+      "status": "Field note",
+      "page": null,
+      "note": "Compare the multiblock layout with the actual structure. One missing wall block can matter more than the recipe."
+    },
+    {
+      "project": 905040,
+      "v2_file": 6299879,
+      "topic": "Building",
+      "status": "Field note",
+      "page": null,
+      "note": "Preview one detail block on a stationary build before copying it to a larger train design."
+    },
+    {
+      "project": 909207,
+      "v2_file": 7815611,
+      "topic": "Character",
+      "status": "Field note",
+      "page": null,
+      "note": "Record the hostile mob's trait text and location. Do not assume a fixed Tensura EP threshold."
+    },
+    {
+      "project": 910766,
+      "v2_file": 7493644,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: mafglib-0.4.3+mc1.21.1.jar"
+    },
+    {
+      "project": 911437,
+      "v2_file": 6456912,
+      "topic": "World",
+      "status": "Context",
+      "page": "world-generation.md",
+      "note": "A density setting affects how often sites occur. Check the world preset before treating a long search as a missing mod."
+    },
+    {
+      "project": 912441,
+      "v2_file": 8385520,
+      "topic": "Building",
+      "status": "Field note",
+      "page": null,
+      "note": "Compare the ghost layout to your claim boundaries before placing anything."
+    },
+    {
+      "project": 915902,
+      "v2_file": 8177588,
+      "topic": "Client",
+      "status": "Technical",
+      "page": null,
+      "note": "Record the shader pack version and patch version together when reporting a rendering issue."
+    },
+    {
+      "project": 916028,
+      "v2_file": 6964812,
+      "topic": "Client",
+      "status": "Technical",
+      "page": null,
+      "note": "Check Aether lighting effects with the same resource packs before comparing shader settings.",
+      "v2_alias": "Aether Addon: Emissivity"
+    },
+    {
+      "project": 916747,
+      "v2_file": 8040848,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: OctoLib-NEOFORGE-0.6.2+1.21.jar"
+    },
+    {
+      "project": 916943,
+      "v2_file": 7382236,
+      "topic": "World",
+      "status": "Field note",
+      "page": null,
+      "note": "Check the displayed repeat encounter requirements before spending items. Repeat quest rewards are a separate rule."
+    },
+    {
+      "project": 923377,
+      "v2_file": 7575403,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: craftedcore-5.8.2.jar"
+    },
+    {
+      "project": 936015,
+      "v2_file": 8660310,
+      "topic": "Operations",
+      "status": "Technical",
+      "page": null,
+      "note": "Compare generation in new test chunks. Preserve the original world and its preset."
+    },
+    {
+      "project": 936713,
+      "v2_file": 5733125,
+      "topic": "Discovery",
+      "status": "Field note",
+      "page": null,
+      "note": "Inspect the enchantment entry and valid item types before spending levels."
+    },
+    {
+      "project": 938643,
+      "v2_file": 5453382,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: melody_neoforge_1.0.10_MC_1.21.jar"
+    },
+    {
+      "project": 940057,
+      "v2_file": 6054947,
+      "topic": "Operations",
+      "status": "Technical",
+      "page": null,
+      "note": "When investigating a missing biome, compare seed, dimension and generation profile together."
+    },
+    {
+      "project": 940673,
+      "v2_file": 7563724,
+      "topic": "Discovery",
+      "status": "Field note",
+      "page": null,
+      "note": "Compare the schematic's material list with available recipes before counting a complete batch."
+    },
+    {
+      "project": 944035,
+      "v2_file": 8715533,
+      "topic": "World",
+      "status": "Context",
+      "page": "bosses-and-dimensions.md",
+      "note": "Confirm the individual encounter is from Legendary Monsters before checking the integration."
+    },
+    {
+      "project": 947914,
+      "v2_file": 8299240,
+      "topic": "Production",
+      "status": "Field note",
+      "page": null,
+      "note": "Check the connection layout and facing on one part in isolation before rebuilding your line."
+    },
+    {
+      "project": 959439,
+      "v2_file": 8603640,
+      "topic": "Production",
+      "status": "Field note",
+      "page": null,
+      "note": "Check the food's exact production step. A similar Farmer's Delight item may use a different station."
+    },
+    {
+      "project": 968398,
+      "v2_file": 8714287,
+      "topic": "Building",
+      "status": "Field note",
+      "page": null,
+      "note": "Try a single copycat shape with the intended material and verify how it appears from both sides."
+    },
+    {
+      "project": 968868,
+      "v2_file": 7980010,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: Zeta-1.1-40.jar"
+    },
+    {
+      "project": 974855,
+      "v2_file": 8111937,
+      "topic": "Settlements",
+      "status": "Field note",
+      "page": null,
+      "note": "Search for Byzantine in the Build Tool, then check the footprint against nearby buildings.",
+      "v2_alias": "Byzantine Styles Pack for Minecolonies"
+    },
+    {
+      "project": 986583,
+      "v2_file": 8469405,
+      "topic": "World",
+      "status": "Field note",
+      "page": null,
+      "note": "Check server rules and the spawner tooltip before moving or modifying any spawner."
+    },
+    {
+      "project": 1001614,
+      "v2_file": 8345326,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: lionfishapi-3.1.jar"
+    },
+    {
+      "project": 1005914,
+      "v2_file": 7568897,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: fzzy_config-0.7.6+1.21+neoforge.jar"
+    },
+    {
+      "project": 1007578,
+      "v2_file": 7524185,
+      "topic": "Connections",
+      "status": "Field note",
+      "page": null,
+      "note": "Look for the desired Chipped variant in the active conversion list first."
+    },
+    {
+      "project": 1010827,
+      "v2_file": 8587525,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: uranus-2.4.1-bugfix-1.21.1-neoforge.jar"
+    },
+    {
+      "project": 1012211,
+      "v2_file": 8323152,
+      "topic": "Connections",
+      "status": "Technical",
+      "page": null,
+      "note": "Use the exact YUNG structure variant when recording an unexpected loot entry."
+    },
+    {
+      "project": 1015096,
+      "v2_file": 5812193,
+      "topic": "World",
+      "status": "Context",
+      "page": "structures.md",
+      "note": "Compare the visible mineshaft layout and elevation before assuming a corridor follows vanilla generation."
+    },
+    {
+      "project": 1015100,
+      "v2_file": 8702150,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: YungsApi-1.21.1-NeoForge-5.1.8.jar"
+    },
+    {
+      "project": 1015105,
+      "v2_file": 6272264,
+      "topic": "World",
+      "status": "Context",
+      "page": "structures.md",
+      "note": "Treat the portal room as a search objective rather than relying on a vanilla stronghold layout."
+    },
+    {
+      "project": 1015112,
+      "v2_file": 5954804,
+      "topic": "World",
+      "status": "Context",
+      "page": "structures.md",
+      "note": "Identify the actual dungeon layout instead of relying on a vanilla room diagram."
+    },
+    {
+      "project": 1015118,
+      "v2_file": 6606621,
+      "topic": "World",
+      "status": "Context",
+      "page": "structures.md",
+      "note": "Check the structure source before following a standard Nether fortress route."
+    },
+    {
+      "project": 1015127,
+      "v2_file": 6300968,
+      "topic": "World",
+      "status": "Field note",
+      "page": null,
+      "note": "Check the End island layout in the current world before relying on vanilla landmarks."
+    },
+    {
+      "project": 1015146,
+      "v2_file": 5812546,
+      "topic": "World",
+      "status": "Field note",
+      "page": null,
+      "note": "Use the structure name and location when reporting small world features or generation overlaps."
+    },
+    {
+      "project": 1015149,
+      "v2_file": 5812553,
+      "topic": "World",
+      "status": "Field note",
+      "page": null,
+      "note": "Check the surroundings before treating a generated bridge as part of a player settlement."
+    },
+    {
+      "project": 1015157,
+      "v2_file": 6485740,
+      "topic": "Operations",
+      "status": "Technical",
+      "page": null,
+      "note": "For a missing resource, compare the active pack and its ordering with a clean profile."
+    },
+    {
+      "project": 1023259,
+      "v2_file": 6961457,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: prickle-neoforge-1.21.1-21.1.11.jar"
+    },
+    {
+      "project": 1040076,
+      "v2_file": 7037563,
+      "topic": "World",
+      "status": "Recheck",
+      "page": "compatibility-matrix.md",
+      "note": "The candidate lists 2.0-beta.7. Test this exact base file together with its bridge before relying on historical results."
+    },
+    {
+      "project": 1040210,
+      "v2_file": 8128062,
+      "topic": "World",
+      "status": "Field note",
+      "page": null,
+      "note": "Include elevation as well as dimension when identifying a possible soaring structure."
+    },
+    {
+      "project": 1059879,
+      "v2_file": 8631983,
+      "topic": "Production",
+      "status": "Field note",
+      "page": null,
+      "note": "Check the terminal and the contraption separately. Do not assume it works like a stationary storage network."
+    },
+    {
+      "project": 1065904,
+      "v2_file": 6231426,
+      "topic": "Discovery",
+      "status": "Field note",
+      "page": null,
+      "note": "Match the profession to the relevant workstation. A recipe-viewer entry is not proof of a specific trade."
+    },
+    {
+      "project": 1072905,
+      "v2_file": 7738312,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: jupiter-2.3.7-1.21.1-neoforge.jar"
+    },
+    {
+      "project": 1073197,
+      "v2_file": 5895490,
+      "topic": "World",
+      "status": "Field note",
+      "page": null,
+      "note": "Verify the Aether destination before searching for addon villages. Overworld village maps do not establish availability."
+    },
+    {
+      "project": 1080592,
+      "v2_file": 8668881,
+      "topic": "World",
+      "status": "Field note",
+      "page": null,
+      "note": "Confirm which destination your profile exposes. Record a return point before exploring."
+    },
+    {
+      "project": 1088877,
+      "v2_file": 8130121,
+      "topic": "World",
+      "status": "Field note",
+      "page": null,
+      "note": "Check the origin of a farm building before treating it as an active colony worksite."
+    },
+    {
+      "project": 1090999,
+      "v2_file": 8359493,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: addonslib-neoforge-1.21.1-1.14.jar"
+    },
+    {
+      "project": 1091564,
+      "v2_file": 8296207,
+      "topic": "Connections",
+      "status": "Field note",
+      "page": null,
+      "note": "Verify the requested Quark material and Macaw's variant are both available."
+    },
+    {
+      "project": 1100379,
+      "v2_file": 8703661,
+      "topic": "Connections",
+      "status": "Field note",
+      "page": null,
+      "note": "Identify whether the item belongs to Artifacts or Relics before expecting the integration to apply."
+    },
+    {
+      "project": 1104882,
+      "v2_file": 6533725,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: txnilib-neoforge-1.0.24-1.21.1.jar"
+    },
+    {
+      "project": 1111586,
+      "v2_file": 6913179,
+      "topic": "World",
+      "status": "Field note",
+      "page": null,
+      "note": "Compare the underground biome and depth, not only the surface map."
+    },
+    {
+      "project": 1119394,
+      "v2_file": 7317479,
+      "topic": "Building",
+      "status": "Field note",
+      "page": null,
+      "note": "Check stair orientation, overhead clearance and the edge facing your balcony."
+    },
+    {
+      "project": 1126493,
+      "v2_file": 7864313,
+      "topic": "Client",
+      "status": "Technical",
+      "page": null,
+      "note": "If a cipher font is unreadable, compare the same text with the default resource pack."
+    },
+    {
+      "project": 1133580,
+      "v2_file": 7452053,
+      "topic": "Discovery",
+      "status": "Field note",
+      "page": null,
+      "note": "Check the category and active viewer when a recipe tab is missing. A display helper does not add the underlying recipe."
+    },
+    {
+      "project": 1140209,
+      "v2_file": 7905387,
+      "topic": "Connections",
+      "status": "Recheck",
+      "page": "compatibility-matrix.md",
+      "note": "This is the bridge, not Ice and Fire itself. Retest the exact pair before claiming dedicated-server support."
+    },
+    {
+      "project": 1140214,
+      "v2_file": 7905400,
+      "topic": "Connections",
+      "status": "Context",
+      "page": "magic.md",
+      "note": "Confirm which resource the active spell consumes before applying the base spellbook's costs."
+    },
+    {
+      "project": 1148149,
+      "v2_file": 8379529,
+      "topic": "Character",
+      "status": "Context",
+      "page": "tensura-reference/configuration/index.md",
+      "note": "Use the Mysticism source labels for pools and costs. Do not apply base Tensura rates to a different addon."
+    },
+    {
+      "project": 1149270,
+      "v2_file": 5944231,
+      "topic": "Production",
+      "status": "Field note",
+      "page": null,
+      "note": "Find the Aether ingredient's cutting recipe before substituting an Overworld material."
+    },
+    {
+      "project": 1152715,
+      "v2_file": 8328790,
+      "topic": "Connections",
+      "status": "Technical",
+      "page": null,
+      "note": "Identify the Moog structure and container before comparing its loot with another structure family."
+    },
+    {
+      "project": 1167848,
+      "v2_file": 7411492,
+      "topic": "Discovery",
+      "status": "Field note",
+      "page": null,
+      "note": "Check the active recipe presentation settings before reporting that a secondary list has disappeared."
+    },
+    {
+      "project": 1184570,
+      "v2_file": 8558526,
+      "topic": "Production",
+      "status": "Context",
+      "page": "forging-and-metalworks.md",
+      "note": "Compare the foundry shape with the documented volume, perimeter and height limits."
+    },
+    {
+      "project": 1199188,
+      "v2_file": 7897500,
+      "topic": "Connections",
+      "status": "Context",
+      "page": "forging-and-metalworks.md",
+      "note": "Verify the metal and its effective fluid recipe before planning a cast."
+    },
+    {
+      "project": 1203668,
+      "v2_file": 8598508,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: Data_Anchor-neoforge-1.21.1-2.0.0.16.jar"
+    },
+    {
+      "project": 1205426,
+      "v2_file": 8759960,
+      "topic": "Discovery",
+      "status": "Field note",
+      "page": null,
+      "note": "Inspect the target's loot conditions. A chance entry does not promise a drop on the next kill."
+    },
+    {
+      "project": 1205717,
+      "v2_file": 6220344,
+      "topic": "Connections",
+      "status": "Field note",
+      "page": null,
+      "note": "Compare the source block and finished variant before trying the same operation on stacks."
+    },
+    {
+      "project": 1210171,
+      "v2_file": 6963018,
+      "topic": "Client",
+      "status": "Technical",
+      "page": null,
+      "note": "Compare a single framed item from the same viewing angle before diagnosing a whole storage wall."
+    },
+    {
+      "project": 1226755,
+      "v2_file": 8503147,
+      "topic": "Connections",
+      "status": "Field note",
+      "page": null,
+      "note": "Confirm one storage block accepts an item before testing the linked Create line."
+    },
+    {
+      "project": 1230188,
+      "v2_file": 8576396,
+      "topic": "Character",
+      "status": "Context",
+      "page": "race-and-evolution.md",
+      "note": "Check the starting pool before planning a race. Later evolution paths are not guaranteed opening choices."
+    },
+    {
+      "project": 1230585,
+      "v2_file": 8022509,
+      "topic": "World",
+      "status": "Context",
+      "page": "bosses-and-dimensions.md",
+      "note": "Identify the boss source before assuming the native Tensura bestiary covers the added encounter."
+    },
+    {
+      "project": 1238567,
+      "v2_file": 8398818,
+      "topic": "Connections",
+      "status": "Field note",
+      "page": null,
+      "note": "Test the backpack alone, then try the Create connection with a single expendable item."
+    },
+    {
+      "project": 1249067,
+      "v2_file": 8313927,
+      "topic": "Character",
+      "status": "Guide",
+      "page": "quests-and-reincarnation-essence.md",
+      "note": "Check the active assignment and RE requirement. EP is not a substitute for RE."
+    },
+    {
+      "project": 1253768,
+      "v2_file": 8679382,
+      "topic": "Character",
+      "status": "Guide",
+      "page": "sin-ultimate-evolution.md",
+      "note": "Compare the seven documented Sin routes with your predecessor skill. The planner is not a server check.",
+      "v2_alias": "Tensura Reincarnated Nightmares"
+    },
+    {
+      "project": 1271268,
+      "v2_file": 6614073,
+      "topic": "World",
+      "status": "Field note",
+      "page": null,
+      "note": "Check whether the site belongs to the Twilight addon before following a base dungeon guide."
+    },
+    {
+      "project": 1303494,
+      "v2_file": 8431140,
+      "topic": "World",
+      "status": "Field note",
+      "page": null,
+      "note": "Check that the dimension is enabled before interpreting Cataclysm encounter notes as portal instructions."
+    },
+    {
+      "project": 1314084,
+      "v2_file": 8123167,
+      "topic": "World",
+      "status": "Context",
+      "page": "bosses-and-dimensions.md",
+      "note": "Confirm which encounter belongs to Bosses'Rise before applying any compatibility or reward assumptions."
+    },
+    {
+      "project": 1326883,
+      "v2_file": 6958285,
+      "topic": "Settlements",
+      "status": "Context",
+      "page": "quests-and-shop.md",
+      "note": "The public download includes 76 MineColonies quest records. Actual construction and quest credit are separate checks.",
+      "v2_alias": "Minecolonies Questline"
+    },
+    {
+      "project": 1337167,
+      "v2_file": 8731537,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: MoogsStructureLib-neoforge-1.21.1-3.1.2.jar"
+    },
+    {
+      "project": 1338320,
+      "v2_file": 7016106,
+      "topic": "Settlements",
+      "status": "Context",
+      "page": "quests-and-shop.md",
+      "note": "Check the currency and conditions on the offer. The shop plan is not a live price list."
+    },
+    {
+      "project": 1339737,
+      "v2_file": 8373992,
+      "topic": "World",
+      "status": "Field note",
+      "page": null,
+      "note": "Check the actual temple variant against the world preset before following a vanilla layout."
+    },
+    {
+      "project": 1340230,
+      "v2_file": 6958326,
+      "topic": "Settlements",
+      "status": "Context",
+      "page": "quests-and-shop.md",
+      "note": "The Beta V2 export contains 39 quest records in this chapter. Use the objectives visible in your current book.",
+      "v2_alias": "When Dungeons Arise Questline"
+    },
+    {
+      "project": 1345948,
+      "v2_file": 8619571,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: emberstextapi-neoforge-1.21.1-3.0.3.jar"
+    },
+    {
+      "project": 1347827,
+      "v2_file": 7224975,
+      "topic": "Discovery",
+      "status": "Field note",
+      "page": null,
+      "note": "Check the generator entry for the fuel source. A viewer category does not establish the output settings."
+    },
+    {
+      "project": 1355708,
+      "v2_file": 8424020,
+      "topic": "World",
+      "status": "Field note",
+      "page": null,
+      "note": "Compare the boss name in the checklist with the active quest. The counters may track different events."
+    },
+    {
+      "project": 1357430,
+      "v2_file": 8729501,
+      "topic": "Production",
+      "status": "Field note",
+      "page": null,
+      "note": "Review any missing block notices against the same profile used to create the schematic."
+    },
+    {
+      "project": 1357724,
+      "v2_file": 8103626,
+      "topic": "Discovery",
+      "status": "Field note",
+      "page": null,
+      "note": "Use the FTB Chunks map to confirm actual claim ownership. A Xaero overlay is only a display."
+    },
+    {
+      "project": 1361850,
+      "v2_file": 7274682,
+      "topic": "Settlements",
+      "status": "Field note",
+      "page": null,
+      "note": "Compare the footprint and materials for the exact schematic before starting a large settlement."
+    },
+    {
+      "project": 1365790,
+      "v2_file": 8241343,
+      "topic": "World",
+      "status": "Field note",
+      "page": null,
+      "note": "Verify the source of any additional eye before using a list written for base End Remastered."
+    },
+    {
+      "project": 1388652,
+      "v2_file": 8404840,
+      "topic": "Settlements",
+      "status": "Field note",
+      "page": null,
+      "note": "Check seller, stack size, currency and total before trading. This is separate from the Quest Shop."
+    },
+    {
+      "project": 1395288,
+      "v2_file": 8744297,
+      "topic": "Building",
+      "status": "Field note",
+      "page": null,
+      "note": "Inspect the placement preview with a small stack. Keep the outline inside your own claim."
+    },
+    {
+      "project": 1399544,
+      "v2_file": 8494688,
+      "topic": "Character",
+      "status": "Field note",
+      "page": null,
+      "note": "Check the trainer's displayed requirement and skill name. An empty version field is not a release number."
+    },
+    {
+      "project": 1409914,
+      "v2_file": 8523314,
+      "topic": "Settlements",
+      "status": "Field note",
+      "page": null,
+      "note": "Select the Lunara style in the plan browser if available. Compare its material list with your local supply.",
+      "v2_alias": "Lunara Colonies - Style Pack"
+    },
+    {
+      "project": 1411826,
+      "v2_file": 8812570,
+      "topic": "Discovery",
+      "status": "Field note",
+      "page": null,
+      "note": "When a display differs from actual crafting, record the exact recipe and input rather than adding another viewer."
+    },
+    {
+      "project": 1418495,
+      "v2_file": 8472566,
+      "topic": "Character",
+      "status": "Context",
+      "page": "skills-ep-and-magicules.md",
+      "note": "Check the book's displayed skill before claiming a reward. The reward pool is separate from mastery.",
+      "v2_alias": "tensura skill books"
+    },
+    {
+      "project": 1420570,
+      "v2_file": 8220794,
+      "topic": "Discovery",
+      "status": "Field note",
+      "page": null,
+      "note": "Use the colony request's exact variant when searching. Confirm the Builder accepts it before processing a batch."
+    },
+    {
+      "project": 1448822,
+      "v2_file": 8614357,
+      "topic": "World",
+      "status": "Context",
+      "page": "bosses-and-dimensions.md",
+      "note": "Finding a structure does not guarantee its boss spawned or that a quest will grant credit."
+    },
+    {
+      "project": 1460499,
+      "v2_file": 8148695,
+      "topic": "Production",
+      "status": "Field note",
+      "page": null,
+      "note": "Look for Eternal Starlight ingredients separately from standard Farmer's Delight ingredients."
+    },
+    {
+      "project": 1467647,
+      "v2_file": 8591085,
+      "topic": "Discovery",
+      "status": "Field note",
+      "page": null,
+      "note": "Compare an item preview with the source slot before assuming the contents moved."
+    },
+    {
+      "project": 1483578,
+      "v2_file": 8733141,
+      "topic": "Production",
+      "status": "Field note",
+      "page": null,
+      "note": "Compare the loaded preview with your footprint and material count before allowing placement."
+    },
+    {
+      "project": 1487788,
+      "v2_file": 7766770,
+      "topic": "Building",
+      "status": "Field note",
+      "page": null,
+      "note": "Check the realm's automated placement rules before using the printer. A loaded mod does not grant permission."
+    },
+    {
+      "project": 1489224,
+      "v2_file": 8414486,
+      "topic": "Character",
+      "status": "Context",
+      "page": "subordinates-and-naming.md",
+      "note": "Read the naming rules first. A named subordinate is not automatically a colony worker."
+    },
+    {
+      "project": 1489273,
+      "v2_file": 7844220,
+      "topic": "World",
+      "status": "Recheck",
+      "page": "compatibility-matrix.md",
+      "note": "Earlier construction-order failures need a retest with the full dependency set. A client listing cannot clear them."
+    },
+    {
+      "project": 1490800,
+      "v2_file": 8634809,
+      "topic": "Character",
+      "status": "Guide",
+      "page": "beyond-adventures.md",
+      "note": "Open the missions interface, not FTB Quests. The candidate filename says 1.1.9; its internal version field says 1.0.0."
+    },
+    {
+      "project": 1492763,
+      "v2_file": 8364894,
+      "topic": "Libraries",
+      "status": "Technical",
+      "page": null,
+      "note": "Match the requesting mod to this candidate file: irons_lib-1.21.1-2.1.0.jar"
+    },
+    {
+      "project": 1498476,
+      "v2_file": 7861635,
+      "topic": "Production",
+      "status": "Field note",
+      "page": null,
+      "note": "Confirm which inventory holds the sample materials before linking a large schematic job."
+    },
+    {
+      "project": 1501493,
+      "v2_file": 8375576,
+      "topic": "Connections",
+      "status": "Context",
+      "page": "teams-and-claims.md",
+      "note": "Test protection on a spare claim with a non-operator. Do not treat the overlay as proof of ability coverage."
+    },
+    {
+      "project": 1501711,
+      "v2_file": 8705119,
+      "topic": "Character",
+      "status": "Context",
+      "page": "gear-evolution.md",
+      "note": "Compare an item's EP before and after use. The progression outline does not establish a universal threshold."
+    },
+    {
+      "project": 1505110,
+      "v2_file": 8060740,
+      "topic": "Character",
+      "status": "Guide",
+      "page": "ascension-and-awakening.md",
+      "note": "Check altar requirements first. The snapshot reports 1.0.0, while its filename is ascension-2.1.2.jar."
+    },
+    {
+      "project": 1509667,
+      "v2_file": 8534933,
+      "topic": "Character",
+      "status": "Field note",
+      "page": null,
+      "note": "Compare the reported EP to the same character and equipment set. No universal conversion is documented here."
+    },
+    {
+      "project": 1514050,
+      "v2_file": 8328789,
+      "topic": "Settlements",
+      "status": "Guide",
+      "page": "quests-and-shop.md#banking",
+      "note": "Check which account and currency the interface shows. A bank balance is not automatically quest currency."
+    },
+    {
+      "project": 1517089,
+      "v2_file": 7942217,
+      "topic": "World",
+      "status": "Field note",
+      "page": null,
+      "note": "The export identifies this as a Tensura checklist addon, not a second boss roster.",
+      "v2_alias": "Boss Checklist: Tensura addon"
+    },
+    {
+      "project": 1525266,
+      "v2_file": 8679395,
+      "topic": "Libraries",
+      "status": "Context",
+      "page": "compatibility-matrix.md",
+      "note": "The colony dependency is not the TR: Nightmare content project. Check each separately."
+    },
+    {
+      "project": 1537128,
+      "v2_file": 8057200,
+      "topic": "Discovery",
+      "status": "Field note",
+      "page": null,
+      "note": "Use the worker's actual request to confirm the crop. A visible tooltip is not a delivery receipt."
+    },
+    {
+      "project": 1542062,
+      "v2_file": 8443308,
+      "topic": "Discovery",
+      "status": "Field note",
+      "page": null,
+      "note": "Compare viewer startup on the same profile before attributing missing recipes to the accelerator."
+    },
+    {
+      "project": 1545102,
+      "v2_file": 8099939,
+      "topic": "Connections",
+      "status": "Context",
+      "page": "storage-and-logistics.md",
+      "note": "This is the backpack expansion project. Verify contents on a spare backpack before relying on component retention.",
+      "v2_alias": "Tensura Backpack Expansion"
+    },
+    {
+      "project": 1550673,
+      "v2_file": 8725930,
+      "topic": "Connections",
+      "status": "Field note",
+      "page": null,
+      "note": "Check the colony and Create components separately before attributing a failed transfer to the bridge.",
+      "v2_alias": "Create: MineColonies Link"
+    },
+    {
+      "project": 1551920,
+      "v2_file": 8151125,
+      "topic": "Discovery",
+      "status": "Field note",
+      "page": null,
+      "note": "Check the compass target and map dimension before treating a missing marker as a failed search."
+    },
+    {
+      "project": 1560818,
+      "v2_file": 8245633,
+      "topic": "Character",
+      "status": "Field note",
+      "page": null,
+      "note": "Use the in-game tree for available paths. Compare missing branches with your race and current profile."
+    },
+    {
+      "project": 1563627,
+      "v2_file": 8218712,
+      "topic": "Discovery",
+      "status": "Field note",
+      "page": null,
+      "note": "Compare the actual Silent Gear tool and mining target. Jade reports information rather than granting a tier."
+    },
+    {
+      "project": 1574897,
+      "v2_file": 8797405,
+      "topic": "Connections",
+      "status": "Context",
+      "page": "minecolonies-and-nations.md",
+      "note": "Check the exact integration version before depending on reputation, diplomacy or combat rules."
+    },
+    {
+      "project": 1580262,
+      "v2_file": 8302946,
+      "topic": "Connections",
+      "status": "Context",
+      "page": "gear-evolution.md",
+      "note": "Confirm the required Tensura material and processing route. A project listing supplies no conversion ratio."
+    },
+    {
+      "project": 1584653,
+      "v2_file": 8318684,
+      "topic": "Character",
+      "status": "Field note",
+      "page": null,
+      "note": "Check the visible utility action and required permission. Do not assume a command is public."
+    },
+    {
+      "project": 1589409,
+      "v2_file": 8327180,
+      "topic": "Connections",
+      "status": "Technical",
+      "page": null,
+      "note": "Verify that a specific Twilight container is instanced before assuming the whole structure shares one policy."
+    },
+    {
+      "project": 1603667,
+      "v2_file": 8585634,
+      "topic": "Character",
+      "status": "Field note",
+      "page": null,
+      "note": "Look for the Tensura source label before comparing this item with the separate Artifacts mod.",
+      "v2_alias": "Tensura: Ancient Artifacts"
+    },
+    {
+      "project": 1604504,
+      "v2_file": 8404046,
+      "topic": "Operations",
+      "status": "Technical",
+      "page": null,
+      "note": "Check which script invokes the Tensura integration and whether its exact mod version is present.",
+      "v2_alias": "TenSuraJS"
+    },
+    {
+      "project": 1621796,
+      "v2_file": 8704049,
+      "topic": "Operations",
+      "status": "Technical",
+      "page": null,
+      "note": "Distinguish the event core from the separate default lunar events and shader support."
+    },
+    {
+      "project": 1621820,
+      "v2_file": 8704053,
+      "topic": "World",
+      "status": "Field note",
+      "page": null,
+      "note": "Check the current lunar event message before assuming ordinary night conditions."
+    },
+    {
+      "project": 1621851,
+      "v2_file": 8687072,
+      "topic": "Client",
+      "status": "Technical",
+      "page": null,
+      "note": "Compare the same lunar event with shaders on and off before concluding the event is missing."
+    },
+    {
+      "project": 1625163,
+      "v2_file": 8609093,
+      "topic": "Discovery",
+      "status": "Field note",
+      "page": null,
+      "note": "Inspect the processing category. A recipe to build a machine does not explain its operating inputs."
+    },
+    {
+      "project": 1627175,
+      "v2_file": 8696279,
+      "topic": "Character",
+      "status": "Field note",
+      "page": null,
+      "note": "Check the displayed mining tier before committing to a tool. The low-magisteel change is configurable upstream."
+    },
+    {
+      "project": 1635097,
+      "v2_file": 8640889,
+      "topic": "Character",
+      "status": "Context",
+      "page": "great-sage.md",
+      "note": "Compare the analysis features with the possession rule. A missing assessment need not be a broken tooltip."
+    },
+    {
+      "project": 1637623,
+      "v2_file": 8576077,
+      "topic": "Discovery",
+      "status": "Field note",
+      "page": null,
+      "note": "Record the full item ID from the enhanced tooltip when two items have the same translated name."
+    },
+    {
+      "project": 1648960,
+      "v2_file": 8799164,
+      "topic": "Character",
+      "status": "Field note",
+      "page": null,
+      "note": "Use the item source to find the engineering recipe. Do not assume a conversion between character Magicules and machine energy."
+    },
+    {
+      "project": 1651764,
+      "v2_file": 8655799,
+      "topic": "Connections",
+      "status": "Context",
+      "page": "bosses-and-dimensions.md",
+      "note": "Look for the separate Bosses'Rise project first. Its bridge has a different filename and purpose."
+    },
+    {
+      "project": 1652024,
+      "v2_file": 8747264,
+      "topic": "Connections",
+      "status": "Context",
+      "page": "bosses-and-dimensions.md",
+      "note": "Separate a Legendary Monsters encounter from the bridge's scaling behavior when reporting a problem."
+    },
+    {
+      "project": 1655129,
+      "v2_file": 8680458,
+      "topic": "Connections",
+      "status": "Field note",
+      "page": null,
+      "note": "Compare the same equipment set before and after equipping the supported relic. Do not assume every ring qualifies."
+    },
+    {
+      "project": 1661923,
+      "v2_file": 8759953,
+      "topic": "Discovery",
+      "status": "Field note",
+      "page": null,
+      "note": "Check core and tooltip versions together before treating a missing loot panel as missing drops."
+    },
+    {
+      "project": 1663734,
+      "v2_file": 8711599,
+      "topic": "Character",
+      "status": "Field note",
+      "page": null,
+      "note": "Check the creature's source before using the bestiary. A base encounter entry may not describe an addon variant."
+    },
+    {
+      "project": 1664189,
+      "v2_file": 8710272,
+      "topic": "Discovery",
+      "status": "Field note",
+      "page": null,
+      "note": "Check the crop or cooking block's original mod when a Jade detail is missing."
+    },
+    {
+      "project": 1668049,
+      "v2_file": 8732456,
+      "topic": "Settlements",
+      "status": "Field note",
+      "page": null,
+      "note": "Check the required blocks and preview size before placing a Worldshaper plan."
+    },
+    {
+      "project": 1668275,
+      "v2_file": 8734110,
+      "topic": "Discovery",
+      "status": "Field note",
+      "page": null,
+      "note": "Compare a spare backpack's inventory to its overlay. An omitted line does not mean an item vanished."
+    },
+    {
+      "project": 1672789,
+      "v2_file": 8762722,
+      "topic": "Character",
+      "status": "Field note",
+      "page": null,
+      "note": "Look for this exact project name in the loaded profile. Beyond Adventures is a different project."
+    },
+    {
+      "project": 1676472,
+      "v2_file": 8778397,
+      "topic": "Client",
+      "status": "Technical",
+      "page": null,
+      "note": "Keep the exact client build and the first error from the startup log. Its name alone is not proof of stability."
+    },
+    {
+      "project": 1676475,
+      "v2_file": 8778415,
+      "topic": "Connections",
+      "status": "Context",
+      "page": "forging-and-metalworks.md",
+      "note": "Administrators can check the active fluid-unit data map after reload. This is not a second foundry."
+    }
+  ]
+}

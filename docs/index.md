@@ -17,7 +17,7 @@ hide:
     <div class="home-hero-actions">
       <a class="home-button home-button--primary" href="join/">Install &amp; Join <span aria-hidden="true">→</span></a>
       <a class="home-button home-button--secondary" href="getting-started/">First Hour <span aria-hidden="true">→</span></a>
-      <a class="home-button home-button--secondary" href="#explore">Explore the wiki <span aria-hidden="true">↓</span></a>
+      <a class="home-button home-button--secondary" href="mod-guide-directory/">Player Guides <span aria-hidden="true">→</span></a>
     </div>
     <p class="home-hero-mantra">Reincarnate <i>·</i> Evolve <i>·</i> Build <i>·</i> Awaken <i>·</i> Rule</p>
   </div>
@@ -28,11 +28,11 @@ hide:
 
 <div class="home-edition-bar">
   <p><strong>Pack documentation</strong><span>Minecraft Java 1.21.1 · NeoForge</span></p>
-  <a href="roadmap/">See what’s being built <span aria-hidden="true">→</span></a>
+  <a href="mod-coverage/">Browse mod inventory <span aria-hidden="true">→</span></a>
 </div>
 
 <section class="home-explore" id="explore" aria-labelledby="home-explore-title">
-  <div class="home-section-heading"><div><p class="home-eyebrow">The world, at your fingertips</p><h2 id="home-explore-title">Find your next move.</h2></div><a href="tensura-reference/">All reference sections <span aria-hidden="true">↗</span></a></div>
+  <div class="home-section-heading"><div><p class="home-eyebrow">The world, at your fingertips</p><h2 id="home-explore-title">Find your next move.</h2></div><a href="tensura-reference/">Tensura Reference <span aria-hidden="true">→</span></a></div>
   <div class="home-directory">
     <a class="home-directory-card home-directory-card--race" href="tensura-reference/races/"><div><span class="home-card-kicker">Become something more</span><h3>Races &amp; evolutions</h3><p>Explore your family, compare forms, and follow each evolution path.</p><span class="home-card-link">Find your race <b aria-hidden="true">→</b></span></div><img src="assets/upstream/tensura/races/raceslime-0c1d6d9158.png" width="512" height="512" alt="" loading="lazy"></a>
     <a class="home-directory-card home-directory-card--skill" href="tensura-reference/skills/"><div><span class="home-card-kicker">Shape your abilities</span><h3>Skills &amp; magic</h3><p>Learn what skills do, how to obtain them, and what they unlock.</p><span class="home-card-link">Build your skill set <b aria-hidden="true">→</b></span></div><img class="home-pixel-icon" src="assets/upstream/tensura/skills/great-sage-157839d932.png" width="160" height="160" alt="" loading="lazy"></a>
@@ -41,7 +41,7 @@ hide:
     <a class="home-directory-card home-directory-card--world" href="tensura-reference/structures/"><div><span class="home-card-kicker">Go beyond the horizon</span><h3>World &amp; structures</h3><p>Discover settlements, landmarks, and places worth exploring.</p><span class="home-card-link">Plan an expedition <b aria-hidden="true">→</b></span></div><img src="assets/upstream/tensura/structures/goblin-chief-tent-61a9607d66.png" width="256" height="256" alt="" loading="lazy"></a>
     <a class="home-directory-card home-directory-card--progression" href="progression-overview/"><div><span class="home-card-kicker">Make every life count</span><h3>Prestige &amp; progression</h3><p>Understand awakening, Soul Grade, prestige, and skill locking.</p><span class="home-card-link">See the progression guide <b aria-hidden="true">→</b></span></div><img class="home-pixel-icon" src="assets/upstream/tensura/races/awakening1-830dc61873.png" width="160" height="160" alt="" loading="lazy"></a>
   </div>
-  <nav class="home-quick-links" aria-label="More wiki sections"><span>Also explore</span><a href="tensura-reference/blocks/">Blocks ↗</a><a href="tensura-reference/biomes/">Biomes ↗</a><a href="tensura-reference/bosses/">Bosses ↗</a><a href="tensura-reference/commands/">Commands ↗</a><a href="tensura-reference/configuration/">Configuration ↗</a><a href="mod-guide-directory/">Mod guides ↗</a></nav>
+  <nav class="home-quick-links" aria-label="More wiki sections"><span>Also explore</span><a href="tensura-reference/blocks/">Blocks ↗</a><a href="tensura-reference/biomes/">Biomes ↗</a><a href="tensura-reference/bosses/">Bosses ↗</a><a href="tensura-reference/commands/">Commands ↗</a><a href="tensura-reference/configuration/">Configuration ↗</a><a href="mod-guide-directory/">Player Guides →</a><a href="mod-coverage/">Mod Inventory →</a></nav>
 </section>
 
 <section class="home-start" aria-labelledby="home-start-title">
@@ -54,7 +54,7 @@ hide:
 </section>
 
 <section class="home-community" aria-labelledby="home-community-title">
-  <div class="home-community-copy"><p class="home-eyebrow">A shared world</p><h2 id="home-community-title">Your story has company.</h2><p>Build a home, meet other players, and find your place in the realm.</p><a class="home-button home-button--secondary" href="getting-started/">How to join <span aria-hidden="true">↗</span></a></div>
+  <div class="home-community-copy"><p class="home-eyebrow">A shared world</p><h2 id="home-community-title">Your story has company.</h2><p>Build a home, meet other players, and find your place in the realm.</p><a class="home-button home-button--secondary" href="join/">How to join <span aria-hidden="true">→</span></a></div>
   <div class="home-realm" data-server-status data-server-address="tsr.infinitegamingservers.com">
     <div class="home-realm-heading"><span>TSR REALM</span><strong data-status-label>Checking…</strong></div>
     <p class="home-realm-address">tsr.infinitegamingservers.com</p>
@@ -66,7 +66,7 @@ hide:
   </div>
 </section>
 
-<footer class="home-footer"><div><strong>Tensura: Sovereign Rebirth</strong><p>A Minecraft 1.21.1 adventure built around Tensura: Reincarnated.</p></div><nav aria-label="Project information"><a href="project/sources-and-attribution/">Sources &amp; image credits</a><a href="current-modlist/">Current modlist</a><a href="roadmap/">Roadmap</a><a href="https://github.com/lastnahaj/Tensura-Sovereign-Rebirth/issues">Report an issue</a></nav></footer>
+<footer class="home-footer"><div><strong>Tensura: Sovereign Rebirth</strong><p>A Minecraft 1.21.1 adventure built around Tensura: Reincarnated.</p></div><nav aria-label="Project information"><a href="project/sources-and-attribution/">Sources &amp; image credits</a><a href="mod-coverage/">Mod Inventory</a><a href="roadmap/">Roadmap</a><a href="https://github.com/lastnahaj/Tensura-Sovereign-Rebirth/issues">Report an issue</a></nav></footer>
 
 <details class="home-media-credits">
   <summary>Homepage image credits</summary>

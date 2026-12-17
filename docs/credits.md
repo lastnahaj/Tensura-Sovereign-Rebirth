@@ -18,7 +18,7 @@ Credit belongs to the authors and contributors of the projects in the current [s
 
 ### Retired integrations
 
-**TensuraMorph**, **ReMorphed**, **TenSura Guild**, and **Woodwalkers** were credited components of earlier TSR designs. They are not included in the current candidate. Their names remain here only to preserve historical attribution, not to advertise current gameplay.
+**TensuraMorph**, **ReMorphed**, and **TenSura Guild** were credited components of earlier TSR designs and are absent from the September 20 candidate. **Woodwalkers**, listed as **Walkers** in the candidate, remains attributed separately. These credits do not imply that the retired integrations are available.
 
 TSR's two small compatibility artifacts are pack-owned lifecycle/data bridges. They do not replace ownership or licensing of the unmodified upstream mods they support.
 
@@ -51,5 +51,7 @@ The race-family banners are TSR concept artwork, not screenshots of in-game mode
 **Tensura: Sovereign Rebirth**
 
 *Reincarnate. Evolve. Build. Awaken. Rule.*
+
+Copyright © 2026 Infinite Gaming Servers applies to original TSR wiki material. Upstream adaptations, art, and other credited material retain their stated terms.
 
 The crest, emblem, and banner under `docs/assets/images/` are TSR project branding. They are not presented as official franchise marks or as replacements for upstream project attribution.

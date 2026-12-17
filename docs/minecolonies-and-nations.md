@@ -1,6 +1,6 @@
 # MineColonies & Nations
 
-MineColonies is not side content in TSR. It is the primary civilization system.
+MineColonies is TSR's planned foundation for NPC settlement building. For a new colony, follow [MineColonies: First Build](first-colony.md). Confirm the realm's land and colony rules before placing your Town Hall.
 
 ## Core stack
 
@@ -9,13 +9,11 @@ MineColonies is not side content in TSR. It is the primary civilization system.
 - Multi-Piston
 - BlockUI
 - Domum Ornamentum
-- Tensura x MineColonies
-- MineColonies Mages
-- Iron's Spells integration
+- Tensura MineColonies Integration
 
 ## Version policy
 
-The initial compatibility branch pins MineColonies to the version targeted by Tensura x MineColonies and MineColonies Mages rather than automatically chasing the newest build.
+The [September 20 candidate](current-modlist.md) lists MineColonies **1.1.1319** and Tensura MineColonies Integration **0.2.3**. MineColonies Mages was removed from that candidate. Iron's Spells is a separate listed mod; its presence does not confirm a colony mage profession. Keep the versions supplied with your confirmed profile.
 
 ## Nation progression
 
@@ -32,8 +30,8 @@ The intended campaign covers:
 
 Tensura x MineColonies is alpha software. Warfare/diplomacy systems are not made mandatory until multiplayer testing passes.
 
-## Beta stability baseline
+## Earlier beta stability baseline {#beta-stability-baseline}
 
-Core citizen and reputation integration is active. Factions, diplomacy, warfare, assassins, defense transformation, reputation raids, extra citizen aggression, and natural rival settlement generation are disabled. Colony blocks are protected from Tensura mob and skill griefing.
+The earlier reviewed configuration enabled core citizen and reputation integration and disabled experimental factions, diplomacy, warfare, assassins, defense transformation, reputation raids, extra citizen aggression, and natural rival settlement generation. It also configured protection against Tensura mob and skill damage around colony blocks. This describes the historical settings, not a current player entitlement or a tested guarantee.
 
-The pack also limits colony population, raid size, background loading, pathfinding, and Structurize schematic work to keep settlement growth predictable on dedicated servers. These limits may be tuned after longer multiplayer profiling, but they are part of the reproducible beta baseline.
+That baseline also capped colony population, raid size, background loading, pathfinding, and schematic work. Ask staff for the current limits; do not plan around an old configuration.

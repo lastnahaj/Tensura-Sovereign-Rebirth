@@ -84,90 +84,102 @@ nav:
       - "Install & Join": join.md
       - "First Hour": getting-started.md
       - "Teams & Claims": teams-and-claims.md
+      - "Find a Recipe": recipe-lookup.md
       - "Troubleshooting": troubleshooting.md
-  - Abilities:
-      - "Overview": tensura-reference/skills/index.md
-      - "Intrinsic Skills": tensura-reference/skills/intrinsic/index.md
-      - "Common Skills": tensura-reference/skills/common/index.md
-      - "Extra Skills": tensura-reference/skills/extra/index.md
-      - "Unique Skills": tensura-reference/skills/unique/index.md
-      - "Ultimate Skills": tensura-reference/skills/ultimate/index.md
-      - "Sin evolution planner": sin-ultimate-evolution.md
-      - "Other Skills": tensura-reference/skills/other/index.md
-      - "Resistances": tensura-reference/resistances/index.md
-      - "Magic": tensura-reference/magic/index.md
-      - "Magic learning": magic-learning.md
-      - "Battlewill": tensura-reference/battlewill/index.md
-      - "Battlewill learning": battlewill-training.md
-      - "Arts": tensura-reference/arts/index.md
-      - "Skills, EP & Magicules": skills-ep-and-magicules.md
-      - "Great Sage": great-sage.md
-  - Races:
-      - "Race Families": tensura-reference/races/index.md
-      - "Evolution Relationships": tensura-reference/races/evolution-trees.md
-      - "Race & Evolution Guide": race-and-evolution.md
-  - Items:
-      - "Items & Materials": tensura-reference/items/index.md
-      - "Grimoire Tiers": tensura-reference/items/grimoires.md
-      - "Magic Staves": tensura-reference/items/magic-staves.md
-      - "Growing Hipokute": tensura-reference/core-mechanics/mechanics-hipokute-farming.md
-      - "Weapons": tensura-reference/weapons/index.md
-      - "Armor": tensura-reference/armor/index.md
-      - "Tools": tensura-reference/tools/index.md
-      - "Gear Evolution": gear-evolution.md
-      - "Forging & Metalworks": forging-and-metalworks.md
-  - Blocks:
-      - "Block Directory": tensura-reference/blocks/index.md
-      - "Decoration & Building": decoration-and-building.md
-      - "Storage & Logistics": storage-and-logistics.md
-  - Mobs:
-      - "Mob Directory": tensura-reference/mobs/index.md
-      - "Bosses": tensura-reference/bosses/index.md
-      - "Bosses & Dimensions": bosses-and-dimensions.md
-      - "Subordinates & Naming": subordinates-and-naming.md
-  - Biomes:
-      - "Biome Directory": tensura-reference/biomes/index.md
-      - "Dimensions": tensura-reference/dimensions/index.md
-      - "World Generation": world-generation.md
-  - Structures:
-      - "Structure Directory": tensura-reference/structures/index.md
-      - "TSR Structures": structures.md
-      - "Adventure, Travel & Loot": adventure-travel-and-loot/index.md
-  - Config:
-      - "Configuration": tensura-reference/configuration/index.md
-      - "Gamerules": tensura-reference/gamerules/index.md
-      - "Server Administration": server-administration.md
-      - "Permissions": permissions.md
-  - Commands: tensura-reference/commands/index.md
-  - Mechanics:
-      - "Core Mechanics": tensura-reference/core-mechanics/index.md
-      - Progression:
-          - "Overview": progression-overview.md
+      - "FAQ": faq.md
+  - Player Guides:
+      - "Guide Directory": mod-guide-directory/index.md
+      - Character & Progression:
+          - "Progression Overview": progression-overview.md
+          - "Race & Evolution": race-and-evolution.md
+          - "Skills, EP & Magicules": skills-ep-and-magicules.md
+          - "Great Sage": great-sage.md
+          - "Magic Learning": magic-learning.md
+          - "Battlewill Training": battlewill-training.md
+          - "Gear Evolution": gear-evolution.md
           - "Prestige, Soul Grade & Skill Locking": prestige-and-soul-grade.md
           - "Quests & Reincarnation Essence": quests-and-reincarnation-essence.md
           - "Race Prestige Requirements": race-prestige-requirements.md
-          - "Beyond Adventures": beyond-adventures.md
           - "Ascension & Awakening": ascension-and-awakening.md
-      - "Hyperbolic Chamber": hyperbolic-chamber.md
-      - "Quests & Shop": quests-and-shop.md
-      - Reference & project:
-          - "Pack Overview": pack-overview.md
-          - "Mod Guide Directory": mod-guide-directory/index.md
-          - "Current Modlist": current-modlist.md
-          - "TSR Progression Differences": tsr-vs-base-tensura.md
-          - "FAQ": faq.md
-          - "Reference Home": tensura-reference/index.md
-          - "Version History": tensura-reference/version-history/index.md
-          - "Other Reference": tensura-reference/other/index.md
-          - "Magic": magic.md
-          - "MineColonies & Nations": minecolonies-and-nations.md
+          - "Sin Evolution Planner": sin-ultimate-evolution.md
+          - "Hyperbolic Chamber": hyperbolic-chamber.md
+          - "TSR vs. Base Tensura": tsr-vs-base-tensura.md
+      - Adventure & Exploration:
+          - "Adventure, Travel & Loot": adventure-travel-and-loot/index.md
+          - "Beyond Adventures": beyond-adventures.md
+          - "Bosses & Dimensions": bosses-and-dimensions.md
+          - "World Generation": world-generation.md
+          - "TSR Structures": structures.md
+          - "Subordinates & Naming": subordinates-and-naming.md
           - "Unique Monsters": unique-monsters.md
-          - "Campaign": campaign.md
+      - Build & Engineering:
+          - "Create: First Press": create-workshop.md
+          - "Mekanism: First Circuit": mekanism-workshop.md
+          - "Forging & Metalworks": forging-and-metalworks.md
+          - "Storage & Logistics": storage-and-logistics.md
+          - "Decoration & Building": decoration-and-building.md
+      - Settlements & Economy:
+          - "MineColonies: First Build": first-colony.md
+          - "MineColonies & Nations": minecolonies-and-nations.md
+          - "Quests, Shops & Banking": quests-and-shop.md
+          - "Player Permissions & Ranks": permissions.md
+      - "Iron's Spells & Tensura": magic.md
+  - Mod Inventory:
+      - "Coverage Map": mod-coverage.md
+      - "Search the Candidate": current-modlist.md
+      - "Development Manifest": mod-manifest.md
+      - "Compatibility Matrix": compatibility-matrix.md
+  - Reference:
+      - "Tensura Reference Home": tensura-reference/index.md
+      - "TR Mysticism Reference": mysticism-reference/index.md
+      - Abilities:
+          - "Skills Overview": tensura-reference/skills/index.md
+          - "Intrinsic Skills": tensura-reference/skills/intrinsic/index.md
+          - "Common Skills": tensura-reference/skills/common/index.md
+          - "Extra Skills": tensura-reference/skills/extra/index.md
+          - "Unique Skills": tensura-reference/skills/unique/index.md
+          - "Ultimate Skills": tensura-reference/skills/ultimate/index.md
+          - "Other Skills": tensura-reference/skills/other/index.md
+          - "Resistances": tensura-reference/resistances/index.md
+          - "Magic": tensura-reference/magic/index.md
+          - "Battlewill": tensura-reference/battlewill/index.md
+          - "Arts": tensura-reference/arts/index.md
+      - Races:
+          - "Race Families": tensura-reference/races/index.md
+          - "Evolution Relationships": tensura-reference/races/evolution-trees.md
+      - Equipment & Materials:
+          - "Items & Materials": tensura-reference/items/index.md
+          - "Grimoire Tiers": tensura-reference/items/grimoires.md
+          - "Magic Staves": tensura-reference/items/magic-staves.md
+          - "Growing Hipokute": tensura-reference/core-mechanics/mechanics-hipokute-farming.md
+          - "Weapons": tensura-reference/weapons/index.md
+          - "Armor": tensura-reference/armor/index.md
+          - "Tools": tensura-reference/tools/index.md
+      - World & Creatures:
+          - "Block Directory": tensura-reference/blocks/index.md
+          - "Mob Directory": tensura-reference/mobs/index.md
+          - "Bosses": tensura-reference/bosses/index.md
+          - "Biome Directory": tensura-reference/biomes/index.md
+          - "Dimensions": tensura-reference/dimensions/index.md
+          - "Structure Directory": tensura-reference/structures/index.md
+      - Mechanics & Commands:
+          - "Core Mechanics": tensura-reference/core-mechanics/index.md
+          - "Configuration": tensura-reference/configuration/index.md
+          - "Gamerules": tensura-reference/gamerules/index.md
+          - "Commands": tensura-reference/commands/index.md
+          - "Other Reference": tensura-reference/other/index.md
+          - "Upstream Version History": tensura-reference/version-history/index.md
+  - "Project & Admin":
+      - "Pack Overview": pack-overview.md
+      - "Roadmap": roadmap.md
+      - "Changelog": changelog.md
+      - Staff:
+          - "Server Administration": server-administration.md
           - "Performance & Optimization": performance-and-optimization.md
           - "Backups & Recovery": backups-and-recovery.md
+      - Development:
+          - "Campaign Design": campaign.md
           - "Quest Implementation": quest-implementation.md
-          - "Compatibility Matrix": compatibility-matrix.md
-          - "Mod Manifest": mod-manifest.md
           - "Build Environment": development/build-environment.md
           - "Runtime Foundation": development/runtime-foundation.md
           - "Configuration Baseline": development/configuration-baseline.md
@@ -177,8 +189,7 @@ nav:
           - "Compatibility Blockers": development/compatibility-blockers.md
           - "Platform Availability": development/platform-availability.md
           - "Phase Reports": development/phase-reports.md
-          - "Roadmap": roadmap.md
-          - "Changelog": changelog.md
+      - Sources & History:
           - "Credits": credits.md
           - "Sources & Attribution": project/sources-and-attribution.md
           - "Upstream Attribution": project/upstream-attribution.md

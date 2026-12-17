@@ -1,92 +1,96 @@
 ---
-title: Mod Guide Directory
-description: Player-facing routes through every major content system in the TSR beta.
+title: Player Guides
+description: Practical guides to TSR character progression, exploration, workshops, settlements, and the economy.
 ---
 
-# Mod Guide Directory
+# Player Guides
 
-The playable profile contains far more than the two upstream article collections. This directory gives every major player-facing mod family a wiki home while keeping libraries, rendering helpers, and server tooling out of the gameplay guides.
+Already in the world? Pick what you want to do next. If you still need a client or server access, start with [Install & Join](../join.md) and [First Hour](../getting-started.md).
 
-<div class="reference-path-grid">
+<div class="tsr-link-grid tsr-featured-guide-list" markdown>
+
+- **[Find a recipe](../recipe-lookup.md)**<br>
+  Use EMI or JEI to check the recipe your profile actually provides.
+
+- **[Build a Create press](../create-workshop.md)**<br>
+  Set up a small workshop and make your first pressed part.
+
+- **[Make a Mekanism circuit](../mekanism-workshop.md)**<br>
+  Find the recipe, establish power, and use an infusion machine.
+
+- **[Start a MineColonies settlement](../first-colony.md)**<br>
+  Check permitted land, place your Town Hall, and get a builder working.
+
+</div>
+
+## Browse by goal
+
+<div class="reference-path-grid tsr-player-guide-grid">
 
 <article class="reference-path-card reference-theme-evolution">
-<img src="../assets/images/reference-races-evolution.png" alt="A reincarnated adventurer facing branching paths" loading="lazy" decoding="async">
+<img src="../assets/images/reference-races-evolution.png" alt="" loading="lazy" decoding="async">
 <div class="reference-path-copy">
-<h2>Character systems</h2>
-<p>Races, evolution, skills, Great Sage, gear growth, and external magic.</p>
+<h3>Grow your character</h3>
+<p>Learn the power loop before committing rare resources to an evolution, prestige, or awakening.</p>
 <div class="reference-path-links">
-<a href="../race-and-evolution/">Race & evolution</a>
-<a href="../tensura-reference/skills/">Skills & abilities</a>
+<a href="../progression-overview/">Progression overview</a>
+<a href="../race-and-evolution/">Race &amp; evolution</a>
+<a href="../skills-ep-and-magicules/">Skills, EP &amp; Magicules</a>
 <a href="../gear-evolution/">Gear evolution</a>
+<a href="../magic/">Iron's Spells &amp; Tensura</a>
 </div>
 </div>
 </article>
 
 <article class="reference-path-card reference-theme-bestiary">
-<img src="../assets/images/reference-bestiary.png" alt="An adventurer confronting a powerful creature" loading="lazy" decoding="async">
+<img src="../assets/images/reference-bestiary.png" alt="" loading="lazy" decoding="async">
 <div class="reference-path-copy">
-<h2>Adventure & bosses</h2>
-<p>Missions, contracts, external encounters, dimensions, travel, and shared loot.</p>
+<h3>Explore and take on bosses</h3>
+<p>Plan an expedition, check the dimension or encounter, and know what is documented about its loot.</p>
 <div class="reference-path-links">
-<a href="../adventure-travel-and-loot/">Adventure & travel</a>
-<a href="../bosses-and-dimensions/">Bosses & dimensions</a>
+<a href="../adventure-travel-and-loot/">Adventure, travel &amp; loot</a>
+<a href="../bosses-and-dimensions/">Bosses &amp; dimensions</a>
+<a href="../world-generation/">World generation</a>
+<a href="../structures/">TSR structures</a>
 </div>
 </div>
 </article>
 
 <article class="reference-path-card reference-theme-world">
-<img src="../assets/images/reference-world-equipment.png" alt="A wide fantasy landscape with equipment in the foreground" loading="lazy" decoding="async">
+<img src="../assets/images/reference-world-equipment.png" alt="" loading="lazy" decoding="async">
 <div class="reference-path-copy">
-<h2>World & structures</h2>
-<p>Terrain, curated dungeons, structure density, settlements, and biome discovery.</p>
+<h3>Build a better workshop</h3>
+<p>Find crafting and metalworking paths, organize storage, or build somewhere worth coming home to.</p>
 <div class="reference-path-links">
-<a href="../world-generation/">World generation</a>
-<a href="../structures/">Structure index</a>
-<a href="../minecolonies-and-nations/">Nations</a>
+<a href="../forging-and-metalworks/">Forging &amp; metalworks</a>
+<a href="../storage-and-logistics/">Storage &amp; logistics</a>
+<a href="../decoration-and-building/">Decoration &amp; building</a>
 </div>
 </div>
 </article>
 
 <article class="reference-path-card reference-theme-abilities">
-<img src="../assets/images/reference-skills-magic.png" alt="Arcane energy and magical symbols" loading="lazy" decoding="async">
+<img src="../assets/images/onboarding-found-a-nation.webp" alt="" loading="lazy" decoding="async">
 <div class="reference-path-copy">
-<h2>Kingdom systems</h2>
-<p>Magic, colonies, crafting, storage, building, quests, teams, and claims.</p>
+<h3>Settle, trade, and play together</h3>
+<p>Protect your land, care for a colony, or check how the quest book, shops, and banking differ.</p>
 <div class="reference-path-links">
-<a href="../magic/">Magic</a>
-<a href="../storage-and-logistics/">Storage</a>
-<a href="../quests-and-shop/">Quests & shop</a>
-<a href="../current-modlist/">Search current mods</a>
+<a href="../teams-and-claims/">Teams &amp; claims</a>
+<a href="../minecolonies-and-nations/">MineColonies &amp; nations</a>
+<a href="../quests-and-shop/">Quests, shops &amp; banking</a>
+<a href="../permissions/">Permissions &amp; ranks</a>
 </div>
 </div>
 </article>
 
 </div>
 
-## Coverage map
+<span id="what-is-still-intentionally-incomplete"></span>
 
-Each row names the player-facing additions covered by that route. **Startup verified** means the assembled runtime reached its recorded client or server gate; it does not mean every encounter or long-session interaction has passed.
+## Find the right kind of detail {#coverage-map}
 
-| Route | Included systems | Current evidence |
-|---|---|---|
-| [Character progression](../progression-overview.md) | Tensura core and extensions, Great Sage, Origins, Ascension, SlimeThrone Extras, Skill Books, Gear Evolution | Core startup and configuration verified; extended progression under validation |
-| [Magic](../magic.md) | Iron's Spells 'n Spellbooks, Tensura compatibility, MineColonies Mages | Client/server startup and configuration verified |
-| [Adventure, travel & loot](../adventure-travel-and-loot/index.md) | Beyond Adventures, Lootr, Waystones, Nature's Compass | Assembled-profile startup verified; extended gameplay under validation |
-| [Bosses & dimensions](../bosses-and-dimensions.md) | Native boss layer, Bosses' Rise, Legendary Monsters, Cataclysm, Mowzie's Mobs, Twilight Forest, The Aether | Present in the profile; individual balance and progression checks remain |
-| [World generation](../world-generation.md) | Terralith, Tectonic, YUNG's structure suite, Repurposed Structures, Sparse Structures, When Dungeons Arise | Playable startup verified; density and long-range exploration remain |
-| [Nations](../minecolonies-and-nations.md) | MineColonies, Structurize, MineColonies Mages, Tensura x MineColonies | Construction/startup verified; long-running colony play remains |
-| [Forging](../forging-and-metalworks.md) | Silent Gear, Productive Metalworks, Silent Gear Metalworks, Almost Unified, Polymorph | Startup and configured integration verified |
-| [Storage](../storage-and-logistics.md) | Sophisticated Backpacks, Backpack Expansion, Sophisticated Storage, Tom's Simple Storage | Startup and recipe policy verified; multiplayer contention remains |
-| [Building](../decoration-and-building.md) | Supplementaries, Amendments, FramedBlocks, Macaw's building suite, Farmer's Delight | Playable startup verified; broad recipe and multiplayer use remains |
-| [Quests & multiplayer](../quests-and-shop.md) | FTB Quests, Teams, Chunks, XMod Compat, Essentials, Quest Shop, LuckPerms | Onboarding load verified; permissions and claim behavior remain |
-| [Interface & discovery](../getting-started.md) | Skill Wiki, Evolution UI, JEI, Jade, Xaero's maps, Controlling, AppleSkin, inventory helpers | Graphical main-menu and resource-load smoke verified |
+- **A named mod:** The [coverage map](../mod-coverage.md) maps the September 20 candidate to guides, project references, technical dependencies, and known documentation gaps. [Search the candidate](../current-modlist.md) for an exact artifact or version.
+- **A specific skill, item, mob, or command:** Use the [Tensura reference](../tensura-reference/index.md) or [TR Mysticism reference](../mysticism-reference/index.md). An upstream entry explains that source, not TSR availability.
+- **A compatibility question:** Check the [compatibility matrix](../compatibility-matrix.md) and your exact profile. Earlier playable-build exclusions or startup passes apply to those recorded builds. Ice &amp; Fire, its Tensura bridge, and Tensura: Unique Monsters can appear in an inventory without being verified for dedicated-server play.
 
-??? warning "Not active in the playable beta"
-    Tensura: Unique Monsters, TR Addon, Ice & Fire with its Tensura bridge, and GriefLogger with its Tensura bridge are retained only as compatibility or design records. They are not presented as playable features. See [Unique Monsters](../unique-monsters.md) and the [Compatibility Matrix](../compatibility-matrix.md).
-
-??? info "Technical-only additions"
-    API libraries, shared dependencies, renderers, memory optimizers, backup tools, pregeneration tools, and profilers do not need player encyclopedia pages. Their versions and roles remain documented in the [Mod Manifest](../mod-manifest.md), [Performance & Optimization](../performance-and-optimization.md), and [Server Administration](../server-administration.md).
-
-## What is still intentionally incomplete?
-
-The directory now covers the installed gameplay families, but it does not invent mechanics that have not been verified. Exact boss reward tables, structure frequency, Waystones costs, long-duration colony behavior, and the full authored campaign will be expanded from runtime evidence as those beta gates close.
+The official public Beta V2 download, September 20 development candidate, and live IGS realm are separate. A guide or inventory entry does not establish which releases, recipes, permissions, or optional content the realm enables.

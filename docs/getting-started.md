@@ -50,6 +50,7 @@ description: A player guide to creating your first character, equipping a skill,
 
 - **Use the opening race menu.** The [Race & Evolution guide](race-and-evolution.md) explains TSR's starting restrictions. The choices you see depend on the profile. The [Reincarnation spell](tensura-reference/core-mechanics/reincarnation.md) is a later reset mechanic with costs. Do not use it to try a starting race.
 - **Start with one skill.** Find the character menu action in **Options → Controls**, open it, and inspect the skills your character actually has. Select a usable skill and assign it to an empty slot if the menu offers one. Check the controls and costs on that profile before trying it in a safe area, away from other players and builds.
+- **Check the actual recipe.** The [recipe lookup guide](recipe-lookup.md) explains how to inspect inputs and uses in EMI or JEI when that viewer is available.
 - **Use the quest book as your checklist.** If your profile exposes FTB Quests, open the quest book and read the tasks already visible to you. The [campaign design](campaign.md) does not promise the same chapter or rewards on every profile.
 
 !!! tip "Three habits that prevent most early frustration"
@@ -115,7 +116,7 @@ Your starting choice is a direction, not a lock-in. The [current modlist](curren
     <div>
       <p class="reference-eyebrow">Equipment and technology</p>
       <h3>Forge gear and build useful systems</h3>
-      <p>Start with Gear Evolution and storage, then explore the installed metalworking, Create, and Mekanism layers as recipes and progression make them available.</p>
+      <p>Start with Gear Evolution and storage, then follow the available metalworking, Create, or Mekanism recipes in your profile.</p>
       <a href="../gear-evolution/">Gear Evolution</a>
       <a href="../forging-and-metalworks/">Forging and Metalworks</a>
       <a href="../storage-and-logistics/">Storage and logistics</a>
@@ -159,6 +160,8 @@ Once food, shelter, controls, and claims are handled, use this three-part route 
 </div>
 
 ## When you are stuck
+
+Use [Player Guides](mod-guide-directory/index.md) to find a first workshop, colony, or exploration goal on your current profile.
 
 <div class="stuck-grid">
   <article><span>?</span><div><h3>I do not understand a race or skill</h3><p>Use the searchable <a href="../tensura-reference/">Tensura Reference</a>. Race pages expose evolution relationships; skill pages retain attributed source descriptions and documented obtainment conditions.</p></div></article>

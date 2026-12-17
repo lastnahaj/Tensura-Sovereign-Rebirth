@@ -1,6 +1,6 @@
 ---
 title: Current Modlist
-description: Search the 299 artifacts in the current TSR 1.21.1 client candidate and review additions, removals, and verification status.
+description: Search the 299 artifacts recorded in the September 20, 2026 TSR client candidate.
 ---
 
 # Current Modlist
@@ -9,13 +9,13 @@ description: Search the 299 artifacts in the current TSR 1.21.1 client candidate
 <img src="../assets/images/reference-world-equipment.png" alt="A fantasy landscape with equipment in the foreground" loading="eager" decoding="async">
 <div>
 <p class="reference-eyebrow">September 20, 2026 candidate</p>
-<h2>299 current client artifacts</h2>
-<p>Search the exact 1.21.1 NeoForge candidate by project, version, filename, or system. Candidate presence and runtime verification remain separate.</p>
+<h2>299 candidate client artifacts</h2>
+<p>Find a project, version, or filename in the archived Minecraft 1.21.1 NeoForge candidate. Search groups are approximate; the coverage map uses explicit reviewed categories.</p>
 </div>
 </section>
 
 <div class="mod-iteration-strip">
-<article><span>Current candidate</span><strong>299</strong><small>artifact records</small></article>
+<article><span>September candidate</span><strong>299</strong><small>artifact records</small></article>
 <article><span>Previous snapshot</span><strong>249</strong><small>August 31</small></article>
 <article><span>Last full smoke</span><strong>239</strong><small>client profile</small></article>
 <article class="mod-iteration-strip__gate"><span>Release gate</span><strong>Pending</strong><small>full candidate validation</small></article>
@@ -32,13 +32,13 @@ description: Search the 299 artifacts in the current TSR 1.21.1 client candidate
 - **[Kingdom systems](minecolonies-and-nations.md)**<br>
   Colonies, quests, teams, claims, shops, and multiplayer progression.
 
-- **[Technology & crafting](forging-and-metalworks.md)**<br>
-  Create, Mekanism, forging, storage, building, and production.
+- **[Technology & crafting](mod-guide-directory/index.md#browse-by-goal)**<br>
+  Find a recipe, build a first Create or Mekanism workshop, or plan storage and metalworking.
 
 </div>
 
 !!! info "Snapshot scope"
-    This snapshot enumerates the current **client candidate** captured on September 20, 2026. Presence confirms that an artifact is in this iteration; it does not mean the complete 299-artifact set has passed cold-start, dedicated-server, restart, gameplay, or redistribution gates. The last fully recorded client smoke remains the 239-mod profile.
+    This is the **September 20, 2026 development client candidate**, not the public CurseForge Beta V2 file or a manifest for the live IGS realm. The last fully recorded 239-mod client smoke was a separate profile. Use the [coverage map](mod-coverage.md) for a browsable, JavaScript-free inventory with guide status.
 
 !!! warning "Compatibility records still apply"
     The snapshot includes Ice & Fire with its Tensura bridge and Tensura: Unique Monsters. Their appearance in a client list does not by itself clear the dedicated-server blockers recorded in the [Compatibility Matrix](compatibility-matrix.md). They remain outside verified release claims until the current exact artifacts pass the required server test matrix.
@@ -59,31 +59,31 @@ description: Search the 299 artifacts in the current TSR 1.21.1 client candidate
 <article class="mod-change-card mod-change-card--removed">
 <span>Removed from the current candidate</span>
 <strong>Retired systems stay retired</strong>
-<p>TensuraMorph, ReMorphed, Tensura Guild, and Woodwalkers are not part of the current iteration. Their old progression pages are retained only as clearly marked historical records.</p>
+<p>TensuraMorph, ReMorphed, and Tensura Guild are absent. This does not remove the separately listed Walkers project or restore the old integrations.</p>
 </article>
 </div>
 
 ??? note "Complete identity changes from the 249-mod snapshot"
     **Removed identities:** ChatManager; foxablazeaqzl's Built-in Tensura Skill Wiki; Just Enough Resources; Minecolonies Mages; ReMorphed; Tensura Guild; Tensura Magic Growth; and TensuraMorph.
 
-    **Already absent and still removed:** Woodwalkers. It was part of an older design baseline, but not the August 31 snapshot or the current candidate.
+    **Name clarification:** The candidate records **Walkers 5.8.12** as `walkers-5.8.12.jar` (project 868922), also published under the name Woodwalkers. Its presence does not bring back the retired TensuraMorph/ReMorphed bridge.
 
     **Artifact replacements:** Bosses'Rise x Tensura Compatibility; FTB Chunks; Legendary Monsters x Tensura Compat; Simple Voice Chat; Structurize; Tensura MineColonies Integration; Tensura: Magicule Engineering; and Tensura: Reincarnated.
 
-<section class="current-modlist" data-modlist-source="assets/data/current-client-modlist.json">
-<div class="current-modlist-tools">
+<section class="current-modlist" data-modlist-source="../assets/data/current-client-modlist.json">
+<div class="current-modlist-tools" hidden>
 <label>
 <span>Search the current modlist</span>
 <input type="search" class="current-modlist-search" placeholder="Try Tensura, Create, Mekanism, 1.21.1…" autocomplete="off">
 </label>
 <div class="current-modlist-filters" role="group" aria-label="Filter modlist by system"></div>
-<p class="current-modlist-status" aria-live="polite">Loading current modlist…</p>
 </div>
+<p class="current-modlist-status" aria-live="polite" hidden>Loading candidate search…</p>
 <div class="current-modlist-grid"></div>
 <p class="current-modlist-empty" hidden>No matching mods. Try a broader search or another system.</p>
-<noscript>The searchable modlist requires JavaScript. The exact snapshot is available as <a href="../assets/data/current-client-modlist.json">JSON</a>.</noscript>
+<p><a href="../mod-coverage/">Browse the full static coverage map</a> or download the <a href="../assets/data/current-client-modlist.json">exact candidate JSON</a>. The search tools require JavaScript.</p>
 </section>
 
 ## Reproducibility note
 
-The downloadable JSON preserves the project name, declared version, exact filename, enabled state, and official distribution URL for every current artifact. The public modlist is an inventory, not a substitute for the compatibility matrix or release evidence; newly added and replaced artifacts are not silently promoted to Verified status.
+The downloadable JSON preserves the project name, declared version, exact filename, enabled state, and official distribution URL for every artifact in this snapshot. The public modlist is an inventory, not a substitute for the compatibility matrix or release evidence; newly added and replaced artifacts are not silently promoted to Verified status.

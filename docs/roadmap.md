@@ -15,7 +15,7 @@
 </section>
 
 !!! danger "Removed systems are not roadmap targets"
-    TensuraMorph, ReMorphed, Tensura Guild, and Woodwalkers are removed from the current iteration. Their historical documentation does not make their mechanics available in the pack. See the [Current Modlist](current-modlist.md#what-changed-in-this-iteration) for the complete snapshot delta.
+    TensuraMorph, ReMorphed, and Tensura Guild are absent from the September candidate. Walkers (Woodwalkers) remains listed independently, not as proof that the retired mimicry integration is available. See the [Current Modlist](current-modlist.md#what-changed-in-this-iteration) for the complete snapshot delta.
 
 | Area | Status | Evidence / next gate |
 |---|---|---|

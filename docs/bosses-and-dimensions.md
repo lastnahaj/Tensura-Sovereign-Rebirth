@@ -1,6 +1,6 @@
 # Bosses & Dimensions
 
-Browse the unified [Tensura Boss Directory](tensura-reference/bosses/index.md) first. External TSR bosses retain their source mod and are never presented as native Tensura content.
+Browse the unified [Tensura Boss Directory](tensura-reference/bosses/index.md) first. External TSR bosses retain their source mod and are never presented as native Tensura content. The status below comes from earlier recorded test profiles, not confirmation of live encounter access or rewards.
 
 ## Encounter layers
 
@@ -17,8 +17,8 @@ The external stack was selected because Ascension and dedicated compatibility la
 
 Presence is not the same as integration. Dedicated compatibility exists for Bosses' Rise and Legendary Monsters; other external encounters are not called Tensura-aware without runtime evidence.
 
-??? warning "Excluded encounter systems"
-    Unique Monsters is deferred because of a reproduced startup-order failure. Ice & Fire and its Tensura bridge are jointly omitted from the playable beta because the bridge targets removed upstream registry classes. Neither is described as active content.
+??? warning "Historical compatibility blockers"
+    An earlier profile reported a Unique Monsters startup-order failure and omitted Ice &amp; Fire and its Tensura bridge after a registry mismatch. These projects appear in the official public Beta V2 and the September candidate, but neither archive demonstrates successful dedicated-server play. See the [compatibility matrix](compatibility-matrix.md) and ask staff before planning a hunt.
 
 ## Worldgen policy
 

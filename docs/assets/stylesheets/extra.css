@@ -117,6 +117,26 @@
   background: linear-gradient(145deg, rgba(21, 87, 213, .08), rgba(142, 76, 245, .06));
 }
 
+.md-typeset .tsr-featured-guide-list {
+  display: block;
+}
+
+.md-typeset .tsr-featured-guide-list > ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  gap: .55rem;
+  margin: 0;
+}
+
+.md-typeset .tsr-featured-guide-list > ul > li {
+  margin: 0;
+  padding: .55rem .7rem;
+}
+
+.md-typeset .tsr-featured-guide-list > ul > li > p {
+  margin: 0;
+}
+
 .reference-badge,
 .reference-category {
   display: inline-block;
@@ -911,7 +931,15 @@
   background: rgba(255, 204, 102, .08);
 }
 
+.current-modlist-tools[hidden],
+.current-modlist-status[hidden] {
+  display: none;
+}
+
 .current-mod-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem .75rem;
   margin-top: auto;
   padding-top: .72rem;
   font-size: .74rem;
@@ -1366,7 +1394,8 @@
   color: #fff;
 }
 
-.reference-path-copy h2 {
+.reference-path-copy h2,
+.tsr-player-guide-grid .reference-path-copy h3 {
   margin: 0 0 .5rem;
   border: 0;
   color: #fff;
@@ -2104,6 +2133,20 @@
 .md-nav--primary > .md-nav__list > .tsr-home-nav-item,
 .md-nav--primary > .md-nav__list > .tsr-live-realm-item { display: block !important; }
 .tsr-live-realm-item { margin: .35rem .55rem .8rem !important; }
+.tsr-live-realm-disclosure > summary {
+  padding: .35rem .45rem;
+  border: 1px solid rgba(51, 214, 255, .24);
+  border-radius: .45rem;
+  color: var(--md-default-fg-color);
+  cursor: pointer;
+  font-size: .65rem;
+  font-weight: 600;
+}
+.tsr-live-realm-disclosure > summary:focus-visible {
+  outline: 2px solid var(--md-accent-fg-color);
+  outline-offset: 2px;
+}
+.tsr-live-realm-disclosure[open] > summary { margin-bottom: .5rem; }
 .server-pulse--rail { width: auto; margin: 0; padding: .72rem; border-radius: .72rem; overflow: hidden; }
 .server-pulse--rail .server-pulse-heading { display: block; }
 .server-pulse--rail .reference-eyebrow { font-size: .55rem; }

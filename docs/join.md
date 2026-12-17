@@ -11,15 +11,15 @@ Use the [official CurseForge Beta V2 file](https://www.curseforge.com/minecraft/
 
 | What you want to do | What to use |
 | --- | --- |
-| Try the public pack | CurseForge lists **Tensura: Sovereign Rebirth [BETA] V2**, file **8833476**, for **Minecraft Java 1.21.1** with **NeoForge**. |
+| Try the public pack | CurseForge lists **Tensura: Sovereign Rebirth [BETA] V2**, file **8833476**, for **Minecraft Java 1.21.1** with **NeoForge 21.1.248** in the package manifest. |
 | Join the IGS realm | Use the exact client profile and release that staff confirm for the realm. The public file does not establish the server's installed version or who can join. |
-| Read about development | The [Current Modlist](current-modlist.md) is a September 20 candidate inventory. Do not use it as an install list for the public file or the live realm. |
+| Read about development | The [Mod Inventory](mod-coverage.md) records the September 20 candidate separately from the public release. Do not use it as an install list for the public file or the live realm. |
 
 ## Install the public build in CurseForge
 
 1. Open the [Beta V2 file page](https://www.curseforge.com/minecraft/modpacks/tensura-sovereign-rebirth/files/8833476) and choose **Install** to open the CurseForge app. If you downloaded the pack ZIP instead, choose **Import** in the app's Minecraft section and select that ZIP. Leave the archive intact.
 2. Open the resulting profile under **My Modpacks**. Confirm the file name or version shown by CurseForge. Launch that profile, not vanilla Minecraft or another pack.
-3. Let the first launch reach the main menu before changing settings. Keep the profile's supplied mod and loader versions. If you use a custom Java runtime, use the Java version for the profile; TSR's documented 1.21.1 development target uses **Java 21**.
+3. Let the first launch reach the main menu before changing settings. Keep the profile's supplied mod and loader versions. If you use a custom Java installation, [use **Java 21**](https://docs.neoforged.net/user/docs/#java) for Minecraft 1.21.1.
 
 See [CurseForge's Minecraft install and import guide](https://support.curseforge.com/support/solutions/articles/9000196984-installing-modpacks) if the app looks different.
 

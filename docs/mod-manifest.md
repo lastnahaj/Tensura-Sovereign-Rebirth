@@ -20,9 +20,9 @@
 
 **TR: Nightmare 1.0.3.2.8 for NeoForge 1.21.1 is in the current candidate.** Its skill, race, boss, item, and world coverage remains version-gated while the complete candidate is validated. It is a content mod distinct from Nightmare Utils. Use the [Nightmares 1.21.1 reference](https://tensuranightmares.wiki.gg/wiki/Abilities/1.21.1) alongside the local artifact evidence while that coverage is completed.
 
-**TensuraMorph, ReMorphed, TenSura Guild, and Woodwalkers are removed.** Their rows below remain only as historical v0.1 design entries and do not describe the current roster.
+**TensuraMorph, ReMorphed, and TenSura Guild are absent from the September 20 candidate.** The historic rows below do not describe the current roster. The separately listed Walkers (Woodwalkers) 5.8.12 artifact remains in the candidate without implying the old bridge is active.
 
-The frozen tables below describe the earlier baseline; they do not override this newer inclusion.
+The frozen tables below describe the earlier baseline. Use the [coverage map](mod-coverage.md) for the reviewed candidate, its delivery profiles, and player-documentation status.
 
 | Status family | Meaning |
 |---|---|
